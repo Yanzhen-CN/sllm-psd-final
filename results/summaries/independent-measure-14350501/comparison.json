@@ -1,0 +1,502 @@
+{
+  "local_server_audits_match": true,
+  "rows": [
+    {
+      "dataset": "gsm8k",
+      "case": "h_solo",
+      "group": "protected",
+      "mean_continuation_ms": 739.7678188048303,
+      "stdev_ms": 1.2980736516315057,
+      "repeat_ms": [
+        741.1967670777813,
+        739.4078569486737,
+        738.8820690102875,
+        741.0486389417201,
+        738.3037620456889
+      ],
+      "mean_useful_tokens": 406,
+      "useful_tokens_per_second": 548.8208457836596,
+      "supported_gflops": 9629.122074831,
+      "supported_gflops_per_useful_token": 23.717049445396555,
+      "draft_fix_gflops": 1878.478954496,
+      "verify_gflops": 7750.643120335,
+      "max_block_gflops": 1203.6402594,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_change_vs_xp_xp_pct": -27.078994672630785
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "xp_xp",
+      "group": "protected",
+      "mean_continuation_ms": 1014.4783598138018,
+      "stdev_ms": 3.397497880770928,
+      "repeat_ms": [
+        1010.214946931228,
+        1012.5691250432283,
+        1013.7490900233388,
+        1017.9251980734989,
+        1017.9334389977157
+      ],
+      "mean_useful_tokens": 406,
+      "useful_tokens_per_second": 400.20567819161516,
+      "supported_gflops": 9629.122074831,
+      "supported_gflops_per_useful_token": 23.717049445396555,
+      "draft_fix_gflops": 1878.478954496,
+      "verify_gflops": 7750.643120335,
+      "max_block_gflops": 1203.6402594,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_change_vs_xp_xp_pct": 0.0
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "xp_xp",
+      "group": "ordinary",
+      "mean_continuation_ms": 1014.4295420031995,
+      "stdev_ms": 3.052006338207408,
+      "repeat_ms": [
+        1010.5264550074935,
+        1012.8400640096515,
+        1013.76214902848,
+        1017.3089120071381,
+        1017.7101299632341
+      ],
+      "mean_useful_tokens": 406,
+      "useful_tokens_per_second": 400.2249374542757,
+      "supported_gflops": 9629.122074831,
+      "supported_gflops_per_useful_token": 23.717049445396555,
+      "draft_fix_gflops": 1878.478954496,
+      "verify_gflops": 7750.643120335,
+      "max_block_gflops": 1203.6402594,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "xp_ds",
+      "group": "protected",
+      "mean_continuation_ms": 997.725145588629,
+      "stdev_ms": 2.250288539492126,
+      "repeat_ms": [
+        998.4939660644159,
+        994.7635949356481,
+        997.6733499206603,
+        1000.893343007192,
+        996.8014740152285
+      ],
+      "mean_useful_tokens": 406,
+      "useful_tokens_per_second": 406.92569671627524,
+      "supported_gflops": 9629.122074831,
+      "supported_gflops_per_useful_token": 23.717049445396555,
+      "draft_fix_gflops": 1878.478954496,
+      "verify_gflops": 7750.643120335,
+      "max_block_gflops": 1203.6402594,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_change_vs_xp_xp_pct": -1.6514116898706188
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "xp_ds",
+      "group": "ordinary",
+      "mean_continuation_ms": 1178.4219148103148,
+      "stdev_ms": 2.047173300153189,
+      "repeat_ms": [
+        1178.1119500519708,
+        1176.0708410292864,
+        1177.037755958736,
+        1181.1664350098,
+        1179.7225920017809
+      ],
+      "mean_useful_tokens": 243,
+      "useful_tokens_per_second": 206.20797775906485,
+      "supported_gflops": 4709.311410116,
+      "supported_gflops_per_useful_token": 19.37988234615638,
+      "draft_fix_gflops": 924.815511436,
+      "verify_gflops": 3784.49589868,
+      "max_block_gflops": 715.414054107,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "once",
+      "group": "protected",
+      "mean_continuation_ms": 1003.0409584054722,
+      "stdev_ms": 3.456563318226123,
+      "repeat_ms": [
+        999.9864679994062,
+        1001.9335279939696,
+        1002.6339140022174,
+        1008.9745230507106,
+        1001.676358981058
+      ],
+      "mean_useful_tokens": 406,
+      "useful_tokens_per_second": 404.7691139606258,
+      "supported_gflops": 9629.122074831,
+      "supported_gflops_per_useful_token": 23.717049445396555,
+      "draft_fix_gflops": 1878.478954496,
+      "verify_gflops": 7750.643120335,
+      "max_block_gflops": 1203.6402594,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_change_vs_xp_xp_pct": -1.127416991963126
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "once",
+      "group": "ordinary",
+      "mean_continuation_ms": 1133.3343480015174,
+      "stdev_ms": 2.5287676227370697,
+      "repeat_ms": [
+        1131.5110329305753,
+        1133.8924010051414,
+        1133.793381974101,
+        1137.009086087346,
+        1130.4658380104229
+      ],
+      "mean_useful_tokens": 274,
+      "useful_tokens_per_second": 241.76448943170402,
+      "supported_gflops": 6021.116515901,
+      "supported_gflops_per_useful_token": 21.974877795259125,
+      "draft_fix_gflops": 1222.376933836,
+      "verify_gflops": 4798.739582065,
+      "max_block_gflops": 1203.640259317,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "mbpp",
+      "case": "h_solo",
+      "group": "protected",
+      "mean_continuation_ms": 874.9334609834477,
+      "stdev_ms": 4.436493609493599,
+      "repeat_ms": [
+        868.7123019481078,
+        875.4594089696184,
+        874.8856419697404,
+        881.2150330049917,
+        874.3949190247804
+      ],
+      "mean_useful_tokens": 208,
+      "useful_tokens_per_second": 237.732363974516,
+      "supported_gflops": 9594.893153167,
+      "supported_gflops_per_useful_token": 46.12929400561058,
+      "draft_fix_gflops": 1844.25003372,
+      "verify_gflops": 7750.643119447,
+      "max_block_gflops": 1203.640259272,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_change_vs_xp_xp_pct": -23.301743775189887
+    },
+    {
+      "dataset": "mbpp",
+      "case": "xp_xp",
+      "group": "protected",
+      "mean_continuation_ms": 1140.74752680026,
+      "stdev_ms": 1.7427623335323787,
+      "repeat_ms": [
+        1143.2730850065127,
+        1138.7832160107791,
+        1141.2863750010729,
+        1139.4845769973472,
+        1140.9103809855878
+      ],
+      "mean_useful_tokens": 208,
+      "useful_tokens_per_second": 182.33657765047246,
+      "supported_gflops": 9594.893153167,
+      "supported_gflops_per_useful_token": 46.12929400561058,
+      "draft_fix_gflops": 1844.25003372,
+      "verify_gflops": 7750.643119447,
+      "max_block_gflops": 1203.640259272,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_change_vs_xp_xp_pct": 0.0
+    },
+    {
+      "dataset": "mbpp",
+      "case": "xp_xp",
+      "group": "ordinary",
+      "mean_continuation_ms": 1140.9048356115818,
+      "stdev_ms": 1.4577273189669033,
+      "repeat_ms": [
+        1142.313439049758,
+        1138.8681060634553,
+        1141.8496409896761,
+        1139.902504044585,
+        1141.5904879104346
+      ],
+      "mean_useful_tokens": 208,
+      "useful_tokens_per_second": 182.31143694688754,
+      "supported_gflops": 9594.893153167,
+      "supported_gflops_per_useful_token": 46.12929400561058,
+      "draft_fix_gflops": 1844.25003372,
+      "verify_gflops": 7750.643119447,
+      "max_block_gflops": 1203.640259272,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "dataset": "mbpp",
+      "case": "xp_ds",
+      "group": "protected",
+      "mean_continuation_ms": 1118.4776437934488,
+      "stdev_ms": 2.9484667633278216,
+      "repeat_ms": [
+        1123.6801909981295,
+        1117.5401520449668,
+        1116.3424779661,
+        1117.4380839802325,
+        1117.3873139778152
+      ],
+      "mean_useful_tokens": 208,
+      "useful_tokens_per_second": 185.96706081182228,
+      "supported_gflops": 9594.893153167,
+      "supported_gflops_per_useful_token": 46.12929400561058,
+      "draft_fix_gflops": 1844.25003372,
+      "verify_gflops": 7750.643119447,
+      "max_block_gflops": 1203.640259272,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_change_vs_xp_xp_pct": -1.9522183904511325
+    },
+    {
+      "dataset": "mbpp",
+      "case": "xp_ds",
+      "group": "ordinary",
+      "mean_continuation_ms": 2243.325703800656,
+      "stdev_ms": 6.256291939073013,
+      "repeat_ms": [
+        2253.621191950515,
+        2244.8286960134283,
+        2239.0826350310817,
+        2238.6091320076957,
+        2240.486864000559
+      ],
+      "mean_useful_tokens": 139,
+      "useful_tokens_per_second": 61.961577743483865,
+      "supported_gflops": 3599.432101545,
+      "supported_gflops_per_useful_token": 25.895194975143887,
+      "draft_fix_gflops": 829.175879856,
+      "verify_gflops": 2770.256221689,
+      "max_block_gflops": 533.980883662,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "dataset": "mbpp",
+      "case": "once",
+      "group": "protected",
+      "mean_continuation_ms": 1129.2630118085071,
+      "stdev_ms": 4.542539198248059,
+      "repeat_ms": [
+        1123.140024021268,
+        1128.9238160243258,
+        1128.2068090513349,
+        1130.2334789652377,
+        1135.8109309803694
+      ],
+      "mean_useful_tokens": 208,
+      "useful_tokens_per_second": 184.19092613942024,
+      "supported_gflops": 9594.893153167,
+      "supported_gflops_per_useful_token": 46.12929400561058,
+      "draft_fix_gflops": 1844.25003372,
+      "verify_gflops": 7750.643119447,
+      "max_block_gflops": 1203.640259272,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_change_vs_xp_xp_pct": -1.0067534421018043
+    },
+    {
+      "dataset": "mbpp",
+      "case": "once",
+      "group": "ordinary",
+      "mean_continuation_ms": 1924.5214303955436,
+      "stdev_ms": 3.190379307542615,
+      "repeat_ms": [
+        1921.1781889898703,
+        1923.3940279809758,
+        1923.319597961381,
+        1925.0411100219935,
+        1929.6742270234972
+      ],
+      "mean_useful_tokens": 152,
+      "useful_tokens_per_second": 78.9806741558392,
+      "supported_gflops": 5182.786653008,
+      "supported_gflops_per_useful_token": 34.09728061189474,
+      "draft_fix_gflops": 1095.528580372,
+      "verify_gflops": 4087.258072636,
+      "max_block_gflops": 1196.593128475,
+      "speed_cost_join_allowed": true,
+      "transitions_per_repeat": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "totals": [
+    {
+      "dataset": "gsm8k",
+      "case": "h_solo",
+      "supported_flops": 9629122074831,
+      "useful_tokens": 406,
+      "supported_flops_per_useful_token": 23717049445.396553,
+      "speed_cost_join_allowed": true,
+      "supported_gflops": 9629.122074831,
+      "supported_gflops_per_useful_token": 23.717049445396555
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "xp_xp",
+      "supported_flops": 19258244149662,
+      "useful_tokens": 812,
+      "supported_flops_per_useful_token": 23717049445.396553,
+      "speed_cost_join_allowed": true,
+      "supported_gflops": 19258.244149662,
+      "supported_gflops_per_useful_token": 23.717049445396555
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "xp_ds",
+      "supported_flops": 14338433484947,
+      "useful_tokens": 649,
+      "supported_flops_per_useful_token": 22093117850.457626,
+      "speed_cost_join_allowed": true,
+      "supported_gflops": 14338.433484947,
+      "supported_gflops_per_useful_token": 22.093117850457627
+    },
+    {
+      "dataset": "gsm8k",
+      "case": "once",
+      "supported_flops": 15650238590732,
+      "useful_tokens": 680,
+      "supported_flops_per_useful_token": 23015056751.07647,
+      "speed_cost_join_allowed": true,
+      "supported_gflops": 15650.238590732,
+      "supported_gflops_per_useful_token": 23.015056751076468
+    },
+    {
+      "dataset": "mbpp",
+      "case": "h_solo",
+      "supported_flops": 9594893153167,
+      "useful_tokens": 208,
+      "supported_flops_per_useful_token": 46129294005.61058,
+      "speed_cost_join_allowed": true,
+      "supported_gflops": 9594.893153167,
+      "supported_gflops_per_useful_token": 46.12929400561058
+    },
+    {
+      "dataset": "mbpp",
+      "case": "xp_xp",
+      "supported_flops": 19189786306334,
+      "useful_tokens": 416,
+      "supported_flops_per_useful_token": 46129294005.61058,
+      "speed_cost_join_allowed": true,
+      "supported_gflops": 19189.786306334,
+      "supported_gflops_per_useful_token": 46.12929400561058
+    },
+    {
+      "dataset": "mbpp",
+      "case": "xp_ds",
+      "supported_flops": 13194325254712,
+      "useful_tokens": 347,
+      "supported_flops_per_useful_token": 38023992088.5072,
+      "speed_cost_join_allowed": true,
+      "supported_gflops": 13194.325254712,
+      "supported_gflops_per_useful_token": 38.0239920885072
+    },
+    {
+      "dataset": "mbpp",
+      "case": "once",
+      "supported_flops": 14777679806175,
+      "useful_tokens": 360,
+      "supported_flops_per_useful_token": 41049110572.708336,
+      "speed_cost_join_allowed": true,
+      "supported_gflops": 14777.679806175,
+      "supported_gflops_per_useful_token": 41.04911057270834
+    }
+  ],
+  "scope": "4 source prompts/dataset, B4/channel, eight warmed continuation blocks, five repeats; not full serving"
+}

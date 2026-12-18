@@ -1,0 +1,37 @@
+{
+  "repo": "z-lab/Qwen3-8B-DFlash-b16",
+  "revision": "9b41424b7109f9c5413454f481b09a82b85333f4",
+  "status": "pinned_public_metadata_verified",
+  "api_url": "https://huggingface.co/api/models/z-lab/Qwen3-8B-DFlash-b16/revision/9b41424b7109f9c5413454f481b09a82b85333f4?blobs=true",
+  "config_url": "https://huggingface.co/z-lab/Qwen3-8B-DFlash-b16/resolve/9b41424b7109f9c5413454f481b09a82b85333f4/config.json",
+  "api_response_sha256": "198b7f3bd3d396316da1f82d738897dd4556b73a3d51bfaeeb81253aa93730e9",
+  "config_response_sha256": "9834d608c9ca53d5548b415471ae9e8ebc9aab6cedfc2a7af95b6bd097373102",
+  "config": {
+    "architectures": [
+      "DFlashDraftModel"
+    ],
+    "model_type": "qwen3",
+    "vocab_size": 151936,
+    "hidden_size": 4096,
+    "intermediate_size": 12288,
+    "num_hidden_layers": 5,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 8,
+    "block_size": 16,
+    "dtype": "bfloat16"
+  },
+  "files": [
+    {
+      "name": "config.json",
+      "size_bytes": 1099,
+      "git_blob_id": "15e54c3c5f3f81c90c2a6954cb0858400bb11e61",
+      "lfs_sha256": null
+    },
+    {
+      "name": "model.safetensors",
+      "size_bytes": 2097259104,
+      "git_blob_id": "a9d52d93c6ad6998c0c25e219e6acf1b76842fbf",
+      "lfs_sha256": "c702878094f38ad5843e6ac40b327720b3147ffbf669a5d9ca1974865ca6c080"
+    }
+  ]
+}

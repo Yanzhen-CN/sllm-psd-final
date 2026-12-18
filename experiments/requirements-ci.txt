@@ -1,0 +1,6 @@
+# CPU-only unit-test/report dependencies; no model weights or CUDA runtime.
+# Torch is installed from the explicit CPU index in ci.yml.
+numpy==2.4.4
+scikit-learn==1.6.1
+scipy==1.15.3
+pytest==8.4.2

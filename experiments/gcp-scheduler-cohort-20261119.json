@@ -1,0 +1,115 @@
+{
+  "scope": "existing engineering and main pool only; no future requests",
+  "engineering": [
+    {
+      "id": "gsm8k/train/1138",
+      "prompt": "Jay has decided to save money from his paycheck every week. He has decided that he will increase the amount he saves each week by 10 dollars. If he started by saving 20 dollars this week, how much will he have saved in a month from now?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "5642469ae1147470b5798eb7ae720e9ddebd405b59b430bae88f7ab50f5f1421",
+      "task": "gsm8k"
+    },
+    {
+      "id": "mbpp/train/787",
+      "prompt": "Write a function that matches a string that has an a followed by three 'b'.",
+      "prompt_sha256": "ec21de8d94ae665c89882fcbedd2cc09f6f351eeb69158b2f7a31214d7cd9fce",
+      "task": "mbpp"
+    }
+  ],
+  "main": [
+    {
+      "id": "gsm8k/train/7050",
+      "prompt": "On a construction site, a mason has to build 6 courses of a wall, each having 10 bricks per course. He has to build 4 such walls and realized he won't be able to finish two courses of the last wall because there were not enough bricks. What's the total number of bricks that he has used?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "09b8f51e564f1c8ee6262893de157cc4be973923e77f55055e88eac84f162f4c",
+      "task": "gsm8k"
+    },
+    {
+      "id": "gsm8k/train/5367",
+      "prompt": "Kate has to fill 52 balloons for the party. Each balloon holds 5 gallons of air. For the first 10 minutes, she can fill the balloons at a rate of 8 gallons of air per minute. For the next five minutes, she fills them at half that rate. After that, she fills the rest of the balloons at a rate of 2 gallons of air per minute. How many minutes will it take her to fill all of the balloons?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "1a79e1037222866c90b53528f3a0fff6e300d845b0428d26f1da6909a9a1299f",
+      "task": "gsm8k"
+    },
+    {
+      "id": "gsm8k/train/674",
+      "prompt": "A parking garage near Nora's house is 4 stories tall. There are 100 spots per level. There are 58 open parking spots on the first level. There are 2 more open parking spots on the second level than on the first level, and there are 5 more open parking spots on the third level than on the second level. There are 31 open parking spots on the fourth level. How many full parking spots are there in all?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "ea514a5d26d1c25181c08162194c03510e546a24ea63567f076885bc9e291315",
+      "task": "gsm8k"
+    },
+    {
+      "id": "gsm8k/train/1649",
+      "prompt": "In a field of 500 clovers, 20% have four leaves and one quarter of these are purple clovers. Assuming these proportions are exactly correct, how many clovers in the field are both purple and four-leaved?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "7a2c3d73f40549464ce53888d7ae1d723caa95a575a3e1edd3507b940013c8cb",
+      "task": "gsm8k"
+    },
+    {
+      "id": "gsm8k/train/4947",
+      "prompt": "Tony bought 3 lottery tickets and chose identical numbers on each ticket. He finds out that 5 of the numbers on each lottery ticket are winning numbers. If each winning number is worth $20 then how much money, in dollars, has Tony won in total?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "21e4c4e8569e1a52dea0c712f61a0202ac05848465ed7a2580ba9285036852fe",
+      "task": "gsm8k"
+    },
+    {
+      "id": "gsm8k/train/3741",
+      "prompt": "Roger uses his lunch break to walk the stairs in his office building.  He can walk 2,000 steps in 30 minutes.  If his daily goal is 10,000 steps, how many minutes will it take him to reach his goal?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "fa00f02c25966d0e8fd4f3509a8e0124f5fb82c993c3a784761245e8dadacbcf",
+      "task": "gsm8k"
+    },
+    {
+      "id": "gsm8k/train/6803",
+      "prompt": "Kim spends $25,000 to open a store.  She makes $4000 a month in revenue and her expenses are $1500 a month.  How long would it take to pay back the cost to open the store?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "9504e1a5f0e709a5e9daf2aa681599488a83d21d99626dfec8e18a7bd31165b7",
+      "task": "gsm8k"
+    },
+    {
+      "id": "gsm8k/train/2211",
+      "prompt": "The trip from Philip's house to the children's school is 2.5 miles, and the trip to the market is 2 miles. He makes the round trip to school two times (when taking the children to school and when bringing them back) every day for 4 days a week. Then he makes a round trip to the market once during weekends. What is his car's mileage for a typical week?\nPlease reason step by step, and put your final answer within \\boxed{}.",
+      "prompt_sha256": "29cf9f82db300277e922778a20971da3f918197c225e7da2027307ccf181145b",
+      "task": "gsm8k"
+    },
+    {
+      "id": "mbpp/train/643",
+      "prompt": "Write a function that checks if a strings contains 'z', except at the start and end of the word.",
+      "prompt_sha256": "343cb7047782948c5b40db5ab63361962ae3d5f1a054cadc7ea848f47da1f3a9",
+      "task": "mbpp"
+    },
+    {
+      "id": "mbpp/train/724",
+      "prompt": "Write a function that takes base and power as arguments and calculate the sum of all digits of the base to the specified power.",
+      "prompt_sha256": "b715941e526c1294a0b7f09f6e1871e14b373fc5ef804fbc0184af9f7bc27458",
+      "task": "mbpp"
+    },
+    {
+      "id": "mbpp/train/796",
+      "prompt": "Write function to find the sum of all items in the given dictionary.",
+      "prompt_sha256": "6c0d46565c9fbad495ca88021281de76bfeba413a65c137e934a53463f783a59",
+      "task": "mbpp"
+    },
+    {
+      "id": "mbpp/train/638",
+      "prompt": "Write a function to calculate the wind chill index rounded to the next integer given the wind velocity in km/h and a temperature in celsius.",
+      "prompt_sha256": "17741a02fd3be86733362c272d8adc2d3e1352c53b27c9bdd1085799d74b5e15",
+      "task": "mbpp"
+    },
+    {
+      "id": "mbpp/train/765",
+      "prompt": "Write a function to find nth polite number. geeksforgeeks.org/n-th-polite-number/",
+      "prompt_sha256": "01f50ad4e14b8090acf8538895fd44164e1b8a95bff0a33869948f2907310be3",
+      "task": "mbpp"
+    },
+    {
+      "id": "mbpp/train/615",
+      "prompt": "Write a function which takes a tuple of tuples and returns the average value for each tuple as a list.",
+      "prompt_sha256": "adfbe212c04b9224ef841c25db0e09f5b714896f52cbddecc29c9b3b133d1b50",
+      "task": "mbpp"
+    },
+    {
+      "id": "mbpp/train/764",
+      "prompt": "Write a python function to count number of digits in a given string.",
+      "prompt_sha256": "442a74abc582e0ed1cf8d884cab36a2266fae1654444b567738cfb23413fcaf4",
+      "task": "mbpp"
+    },
+    {
+      "id": "mbpp/train/608",
+      "prompt": "Write a python function to find nth bell number.",
+      "prompt_sha256": "b3b32b9292a6c24d5ebb4bf6052a155a1cbda86da293feac09e99c10f4f04525",
+      "task": "mbpp"
+    }
+  ]
+}

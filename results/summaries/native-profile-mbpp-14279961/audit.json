@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "records": 1224,
+  "journal_sha256": "6c5641fbac9ff5f9ebd262675c3121bf821ddda66f9c739fa8b60d0aebf5ff6b",
+  "cohort_sha256": "52beff0acc72ca7e0d0860c1288e2ac2068ebfee3560feb352821b261e847d3f",
+  "device": "NVIDIA RTX A6000",
+  "results": {
+    "mbpp|xpress": {
+      "unique_requests": 128,
+      "repeats": 3,
+      "mean_request_seconds": 2.0434540179570226,
+      "mean_request_seconds_CI95": [
+        1.9475891755118027,
+        2.1443368344547706
+      ],
+      "pooled_tokens_per_second": 116.20184399226058,
+      "pooled_tokens_per_second_CI95": [
+        111.80720079872461,
+        120.90227636810125
+      ],
+      "mean_output_tokens": 237.453125,
+      "resource_subset_N": 8,
+      "supported_flops_per_useful_token": 42593925656.349785
+    },
+    "mbpp|ds_full": {
+      "unique_requests": 128,
+      "repeats": 3,
+      "mean_request_seconds": 2.601140189640622,
+      "mean_request_seconds_CI95": [
+        2.500704476678493,
+        2.7001001984133834
+      ],
+      "pooled_tokens_per_second": 91.21600825089747,
+      "pooled_tokens_per_second_CI95": [
+        89.02962983436625,
+        93.49825939052228
+      ],
+      "mean_output_tokens": 237.265625,
+      "resource_subset_N": 8,
+      "supported_flops_per_useful_token": 26498094220.457127
+    },
+    "mbpp|ds_confidence": {
+      "unique_requests": 128,
+      "repeats": 3,
+      "mean_request_seconds": 3.0292101397474953,
+      "mean_request_seconds_CI95": [
+        2.8775104597865115,
+        3.182920015135702
+      ],
+      "pooled_tokens_per_second": 78.42906699757836,
+      "pooled_tokens_per_second_CI95": [
+        75.43144774822115,
+        81.57033129837912
+      ],
+      "mean_output_tokens": 237.578125,
+      "resource_subset_N": 8,
+      "supported_flops_per_useful_token": 24496010597.293415
+    }
+  },
+  "resource_audit": {
+    "passed": true,
+    "records": 144,
+    "journal_sha256": "e991117eac66596c00bd1676f93795c5dedc58e16112e7941a2ce168fca7c02d",
+    "device": "NVIDIA RTX A6000",
+    "source_ids": [
+      "mbpp/train/634",
+      "mbpp/train/642",
+      "mbpp/train/682",
+      "mbpp/train/715",
+      "mbpp/train/842",
+      "mbpp/train/860",
+      "mbpp/train/911",
+      "mbpp/train/972"
+    ],
+    "repeats": 3,
+    "cap": 256,
+    "function_sha256": {
+      "xpress_generate": "f5e4a40b6a338f933c95e50651eef779970e1bfcfd0ee4774c0da0cdc795fdd2",
+      "ds_generate": "fd07d3f1ba073ca9f7b8ea292e24324b9ae7b7c10b3c6a63d1080fc587db0a1a",
+      "ds_loop": "802f80d18f22c1315462241d6c5957461368b41d5f779e57d59ef8d175cb07bd",
+      "ds_propose": "48ada0d7f59996fa1fb72fec4f30d409ee538e075ce60c59319de689f52ababa",
+      "ds_update": "245a5130d5a557748e1bd464ebef0a767a9880013d57f1f3011706fec88ea093",
+      "ds_verify": "4fe79758b6cfccd86a6dc830633ca4f1c45550aeebbd3a50ec92bd18d38bcd9a"
+    },
+    "results": {
+      "xpress": {
+        "mean_request_seconds": 1.9580324366882753,
+        "mean_new_tokens": 233,
+        "pooled_new_tokens_per_second": 118.99700721714565,
+        "mean_verify_rounds": 31.875,
+        "mean_query_positions": 510,
+        "shortened_calls": 0,
+        "mean_supported_flops": 9924384677929.5,
+        "supported_flops_per_useful_token": 42593925656.349785,
+        "mean_supported_flops_by_stage": {
+          "draft_backbone": 1048134980359.375,
+          "jacobi_refiner": 161428823040,
+          "other": 597242019840,
+          "target_prefill": 397204311856.5,
+          "target_verify": 7720374542833.625
+        },
+        "mean_stage_stream_ms": {
+          "draft_backbone": 236.85389590263367,
+          "jacobi_refiner": 34.96281978674233,
+          "target_prefill": 46.770755767822266,
+          "target_verify": 1552.7030878067017
+        },
+        "memory_peak_allocated_gib": 19.56851863861084,
+        "memory_max_increment_gib": 0.07742691040039062,
+        "repeat_mean_seconds": [
+          1.9537592434789985,
+          1.9911933105322532,
+          1.9291447560535744
+        ]
+      },
+      "ds_full": {
+        "mean_request_seconds": 2.4286746180344685,
+        "mean_new_tokens": 233.25,
+        "pooled_new_tokens_per_second": 96.04003692712436,
+        "mean_verify_rounds": 39.75,
+        "mean_query_positions": 318,
+        "shortened_calls": 0,
+        "mean_supported_flops": 6180680476921.625,
+        "supported_flops_per_useful_token": 26498094220.457127,
+        "mean_supported_flops_by_stage": {
+          "confidence": 2421888,
+          "draft_backbone": 601572765674.625,
+          "draft_readout": 346326564864,
+          "markov_sampling": 21687686496,
+          "other": 0.75,
+          "target_prefill": 397204311856.5,
+          "target_verify": 4813886726141.75
+        },
+        "mean_stage_stream_ms": {
+          "confidence": 0.9944120079744607,
+          "draft_backbone": 295.1586077809334,
+          "draft_readout": 70.43479280173779,
+          "markov_sampling": 37.285219721496105,
+          "target_prefill": 46.869603633880615,
+          "target_verify": 1922.6248469352722
+        },
+        "memory_peak_allocated_gib": 19.570818424224854,
+        "memory_max_increment_gib": 0.0797266960144043,
+        "repeat_mean_seconds": [
+          2.4213638535584323,
+          2.47348636406241,
+          2.391173636482563
+        ]
+      },
+      "ds_confidence": {
+        "mean_request_seconds": 2.7883939382154495,
+        "mean_new_tokens": 229.625,
+        "pooled_new_tokens_per_second": 82.35027226710952,
+        "mean_verify_rounds": 46.125,
+        "mean_query_positions": 271.75,
+        "shortened_calls": 187,
+        "mean_supported_flops": 5624896433403.5,
+        "supported_flops_per_useful_token": 24496010597.293415,
+        "mean_supported_flops_by_stage": {
+          "confidence": 2810304,
+          "draft_backbone": 686896328786.375,
+          "draft_readout": 401869504512,
+          "markov_sampling": 25165900368,
+          "other": 0.75,
+          "target_prefill": 397204311856.5,
+          "target_verify": 4113757577575.875
+        },
+        "mean_stage_stream_ms": {
+          "confidence": 1.1494920160621405,
+          "draft_backbone": 341.7807836532593,
+          "draft_readout": 81.72480893135071,
+          "markov_sampling": 43.26298363506794,
+          "target_prefill": 46.920552253723145,
+          "target_verify": 2211.6078577041626
+        },
+        "memory_peak_allocated_gib": 19.571287631988525,
+        "memory_max_increment_gib": 0.08019590377807617,
+        "repeat_mean_seconds": [
+          2.784952594083734,
+          2.830285366915632,
+          2.7499438536469825
+        ]
+      }
+    },
+    "limitations": [
+      "8 development sources, no held-out generalization",
+      "Supported operator FLOPs, not complete hardware FLOPs or energy",
+      "Native B1 costs, not batched serving interference or switching cost",
+      "Both packages resident; memory not package-exclusive",
+      "Stage stream spans omit other work and include launch gaps",
+      "DS fixed confidence0.8 is not complete paper global allocator"
+    ]
+  },
+  "limitations": [
+    "Native B1, not batch32 serving",
+    "Supported operators only, fused SDPA omitted",
+    "Both packages resident",
+    "No new heldout generalization",
+    "Prompt bootstrap, repeats averaged within prompt; not serving-trace uncertainty"
+  ]
+}

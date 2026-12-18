@@ -1,0 +1,724 @@
+{
+  "passed": true,
+  "dataset": "gsm8k",
+  "kind": "sweep",
+  "high": 16,
+  "records": 11,
+  "journal_sha256": "7ab85a3ca8f5b5a6895bf2a3fbcc54fdf1c7f0cd65cdb303991886b56417223e",
+  "summary": [
+    {
+      "method": "xp",
+      "repeat": 0,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 4938,
+            "window_tokens_per_second": 246.9,
+            "window_completed_requests": 33,
+            "mean_response_completed_window": 10.032524456453482,
+            "p95_response_completed_window": 15.767866164911538,
+            "mean_chunk_gap_seconds": 0.6709463775103782,
+            "mean_ttft_completed_window": 1.4052824539725075,
+            "mean_admitted_service_completed_window": 8.97051459869765,
+            "verified_batches_in_window": 54,
+            "all_offered_requests": 54,
+            "all_offered_mean_response": 8.947552140439964,
+            "all_offered_useful_tokens": 7631,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 5271,
+            "window_tokens_per_second": 263.55,
+            "window_completed_requests": 31,
+            "mean_response_completed_window": 18.2285874279276,
+            "p95_response_completed_window": 26.732818523887545,
+            "mean_chunk_gap_seconds": 0.6878979695581526,
+            "mean_ttft_completed_window": 8.758341829232391,
+            "mean_admitted_service_completed_window": 9.81790231719553,
+            "verified_batches_in_window": 58,
+            "all_offered_requests": 146,
+            "all_offered_mean_response": 41.060794967555196,
+            "all_offered_useful_tokens": 21555,
+            "transitions": 0
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 200,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 80,
+          "('ordinary', 8)": 222,
+          "('protected', 5)": 1,
+          "('protected', 3)": 4,
+          "('protected', 2)": 1,
+          "('protected', 1)": 2,
+          "('ordinary', 7)": 1,
+          "('ordinary', 5)": 2,
+          "('ordinary', 4)": 1,
+          "('ordinary', 3)": 1,
+          "('ordinary', 2)": 4,
+          "('ordinary', 1)": 1
+        },
+        "target_subbatches": {
+          "('protected', 8)": 80,
+          "('ordinary', 8)": 222,
+          "('protected', 5)": 1,
+          "('protected', 3)": 4,
+          "('protected', 2)": 1,
+          "('protected', 1)": 2,
+          "('ordinary', 7)": 1,
+          "('ordinary', 5)": 2,
+          "('ordinary', 4)": 1,
+          "('ordinary', 3)": 1,
+          "('ordinary', 2)": 4,
+          "('ordinary', 1)": 1
+        },
+        "transitions": 0
+      },
+      "peak_allocated": 24155008000
+    },
+    {
+      "method": "ds",
+      "repeat": 0,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 5178,
+            "window_tokens_per_second": 258.9,
+            "window_completed_requests": 39,
+            "mean_response_completed_window": 8.896579328482636,
+            "p95_response_completed_window": 14.374843576923013,
+            "mean_chunk_gap_seconds": 0.4996731556634736,
+            "mean_ttft_completed_window": 2.207279265201531,
+            "mean_admitted_service_completed_window": 7.022781406003887,
+            "verified_batches_in_window": 57,
+            "all_offered_requests": 58,
+            "all_offered_mean_response": 8.592990558522207,
+            "all_offered_useful_tokens": 8094,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 3061,
+            "window_tokens_per_second": 153.05,
+            "window_completed_requests": 17,
+            "mean_response_completed_window": 19.91209235387471,
+            "p95_response_completed_window": 26.943152227904648,
+            "mean_chunk_gap_seconds": 0.9086407532284292,
+            "mean_ttft_completed_window": 4.567530237658716,
+            "mean_admitted_service_completed_window": 15.690200211808962,
+            "verified_batches_in_window": 53,
+            "all_offered_requests": 129,
+            "all_offered_mean_response": 61.82997297345437,
+            "all_offered_useful_tokens": 19174,
+            "transitions": 129
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 187,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 86,
+          "('ordinary', 8)": 331,
+          "('protected', 7)": 1,
+          "('protected', 5)": 2,
+          "('protected', 4)": 1,
+          "('protected', 2)": 2,
+          "('protected', 1)": 5,
+          "('ordinary', 7)": 1,
+          "('ordinary', 6)": 1,
+          "('ordinary', 4)": 2,
+          "('ordinary', 3)": 3,
+          "('ordinary', 2)": 2,
+          "('ordinary', 1)": 2
+        },
+        "target_subbatches": {
+          "('protected', 8)": 86,
+          "('ordinary', 8)": 74,
+          "('ordinary', 1)": 393,
+          "('ordinary', 6)": 94,
+          "('ordinary', 7)": 120,
+          "('ordinary', 2)": 31,
+          "('ordinary', 4)": 10,
+          "('ordinary', 5)": 32,
+          "('ordinary', 3)": 11,
+          "('protected', 7)": 1,
+          "('protected', 5)": 2,
+          "('protected', 4)": 1,
+          "('protected', 2)": 2,
+          "('protected', 1)": 5
+        },
+        "transitions": 129
+      },
+      "peak_allocated": 23941141504
+    },
+    {
+      "method": "adaptive",
+      "repeat": 0,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 5251,
+            "window_tokens_per_second": 262.55,
+            "window_completed_requests": 33,
+            "mean_response_completed_window": 9.86817554220783,
+            "p95_response_completed_window": 14.742759926710278,
+            "mean_chunk_gap_seconds": 0.579615372116426,
+            "mean_ttft_completed_window": 1.8265531473426204,
+            "mean_admitted_service_completed_window": 8.375442293529032,
+            "verified_batches_in_window": 58,
+            "all_offered_requests": 54,
+            "all_offered_mean_response": 9.123836782597074,
+            "all_offered_useful_tokens": 8169,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 4353,
+            "window_tokens_per_second": 217.65,
+            "window_completed_requests": 26,
+            "mean_response_completed_window": 18.72340998576524,
+            "p95_response_completed_window": 26.3424682286568,
+            "mean_chunk_gap_seconds": 0.8385551304042149,
+            "mean_ttft_completed_window": 7.366214921393503,
+            "mean_admitted_service_completed_window": 11.70552594297064,
+            "verified_batches_in_window": 54,
+            "all_offered_requests": 140,
+            "all_offered_mean_response": 43.39780320549783,
+            "all_offered_useful_tokens": 20156,
+            "transitions": 71
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 194,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 86,
+          "('ordinary', 8)": 216,
+          "('protected', 5)": 1,
+          "('protected', 4)": 1,
+          "('protected', 3)": 1,
+          "('protected', 2)": 3,
+          "('protected', 1)": 6,
+          "('ordinary', 6)": 1,
+          "('ordinary', 4)": 2,
+          "('ordinary', 2)": 1,
+          "('ordinary', 1)": 2
+        },
+        "target_subbatches": {
+          "('protected', 8)": 86,
+          "('ordinary', 8)": 201,
+          "('ordinary', 1)": 28,
+          "('ordinary', 5)": 4,
+          "('ordinary', 7)": 6,
+          "('ordinary', 6)": 6,
+          "('ordinary', 2)": 2,
+          "('protected', 5)": 1,
+          "('protected', 4)": 1,
+          "('protected', 3)": 1,
+          "('protected', 2)": 3,
+          "('protected', 1)": 6,
+          "('ordinary', 4)": 2
+        },
+        "transitions": 71
+      },
+      "peak_allocated": 23973681152
+    },
+    {
+      "method": "ds",
+      "repeat": 1,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 5248,
+            "window_tokens_per_second": 262.4,
+            "window_completed_requests": 40,
+            "mean_response_completed_window": 8.90044990289025,
+            "p95_response_completed_window": 14.300860933028162,
+            "mean_chunk_gap_seconds": 0.4964922382767849,
+            "mean_ttft_completed_window": 2.175287731422577,
+            "mean_admitted_service_completed_window": 7.059139228169807,
+            "verified_batches_in_window": 58,
+            "all_offered_requests": 61,
+            "all_offered_mean_response": 8.558561148328065,
+            "all_offered_useful_tokens": 8496,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 3008,
+            "window_tokens_per_second": 150.4,
+            "window_completed_requests": 16,
+            "mean_response_completed_window": 19.54193753420259,
+            "p95_response_completed_window": 27.134910851716995,
+            "mean_chunk_gap_seconds": 0.9138294317948538,
+            "mean_ttft_completed_window": 4.4937444546376355,
+            "mean_admitted_service_completed_window": 15.38567989540752,
+            "verified_batches_in_window": 52,
+            "all_offered_requests": 128,
+            "all_offered_mean_response": 61.79666089838429,
+            "all_offered_useful_tokens": 19062,
+            "transitions": 128
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 189,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 86,
+          "('ordinary', 8)": 324,
+          "('protected', 7)": 2,
+          "('protected', 6)": 2,
+          "('protected', 4)": 5,
+          "('protected', 3)": 1,
+          "('protected', 2)": 1,
+          "('protected', 1)": 2,
+          "('ordinary', 7)": 6,
+          "('ordinary', 5)": 2,
+          "('ordinary', 4)": 4,
+          "('ordinary', 2)": 2,
+          "('ordinary', 1)": 3
+        },
+        "target_subbatches": {
+          "('protected', 8)": 86,
+          "('ordinary', 8)": 74,
+          "('ordinary', 1)": 373,
+          "('ordinary', 6)": 93,
+          "('ordinary', 7)": 123,
+          "('ordinary', 2)": 38,
+          "('ordinary', 4)": 9,
+          "('ordinary', 5)": 30,
+          "('ordinary', 3)": 7,
+          "('protected', 7)": 2,
+          "('protected', 6)": 2,
+          "('protected', 4)": 5,
+          "('protected', 3)": 1,
+          "('protected', 2)": 1,
+          "('protected', 1)": 2
+        },
+        "transitions": 128
+      },
+      "peak_allocated": 23784543232
+    },
+    {
+      "method": "adaptive",
+      "repeat": 1,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 5355,
+            "window_tokens_per_second": 267.75,
+            "window_completed_requests": 40,
+            "mean_response_completed_window": 9.120481874991674,
+            "p95_response_completed_window": 14.283417630009353,
+            "mean_chunk_gap_seconds": 0.4934734032685115,
+            "mean_ttft_completed_window": 2.2569618375622666,
+            "mean_admitted_service_completed_window": 7.2032804128248245,
+            "verified_batches_in_window": 59,
+            "all_offered_requests": 59,
+            "all_offered_mean_response": 8.7873096890053,
+            "all_offered_useful_tokens": 8475,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 2726,
+            "window_tokens_per_second": 136.3,
+            "window_completed_requests": 14,
+            "mean_response_completed_window": 19.26974799520602,
+            "p95_response_completed_window": 26.51164193917066,
+            "mean_chunk_gap_seconds": 0.9991109092943565,
+            "mean_ttft_completed_window": 4.552563074011622,
+            "mean_admitted_service_completed_window": 15.054601979142587,
+            "verified_batches_in_window": 48,
+            "all_offered_requests": 128,
+            "all_offered_mean_response": 48.9226054043902,
+            "all_offered_useful_tokens": 18789,
+            "transitions": 58
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 187,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 87,
+          "('ordinary', 8)": 220,
+          "('protected', 6)": 3,
+          "('protected', 5)": 1,
+          "('protected', 4)": 6,
+          "('protected', 3)": 1,
+          "('protected', 2)": 1,
+          "('protected', 1)": 2,
+          "('ordinary', 6)": 4,
+          "('ordinary', 4)": 1,
+          "('ordinary', 3)": 1,
+          "('ordinary', 2)": 1,
+          "('ordinary', 1)": 1
+        },
+        "target_subbatches": {
+          "('protected', 8)": 87,
+          "('ordinary', 8)": 165,
+          "('ordinary', 1)": 97,
+          "('ordinary', 5)": 6,
+          "('ordinary', 7)": 21,
+          "('ordinary', 6)": 28,
+          "('ordinary', 2)": 7,
+          "('ordinary', 4)": 3,
+          "('ordinary', 3)": 2,
+          "('protected', 6)": 3,
+          "('protected', 5)": 1,
+          "('protected', 4)": 6,
+          "('protected', 3)": 1,
+          "('protected', 2)": 1,
+          "('protected', 1)": 2
+        },
+        "transitions": 58
+      },
+      "peak_allocated": 23989353472
+    },
+    {
+      "method": "xp",
+      "repeat": 1,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 5122,
+            "window_tokens_per_second": 256.1,
+            "window_completed_requests": 33,
+            "mean_response_completed_window": 9.83804504899308,
+            "p95_response_completed_window": 15.711303384043276,
+            "mean_chunk_gap_seconds": 0.6759487079662206,
+            "mean_ttft_completed_window": 1.4163645493487518,
+            "mean_admitted_service_completed_window": 8.760208313254584,
+            "verified_batches_in_window": 54,
+            "all_offered_requests": 54,
+            "all_offered_mean_response": 8.866176653049749,
+            "all_offered_useful_tokens": 7818,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 5468,
+            "window_tokens_per_second": 273.4,
+            "window_completed_requests": 34,
+            "mean_response_completed_window": 18.881533707423575,
+            "p95_response_completed_window": 27.913820867892355,
+            "mean_chunk_gap_seconds": 0.6888572045967434,
+            "mean_ttft_completed_window": 9.729663424522561,
+            "mean_admitted_service_completed_window": 9.491917595089248,
+            "verified_batches_in_window": 60,
+            "all_offered_requests": 149,
+            "all_offered_mean_response": 40.76183254602397,
+            "all_offered_useful_tokens": 21792,
+            "transitions": 0
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 203,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 78,
+          "('ordinary', 8)": 226,
+          "('protected', 7)": 1,
+          "('protected', 6)": 3,
+          "('protected', 3)": 2,
+          "('protected', 2)": 1,
+          "('protected', 1)": 3,
+          "('ordinary', 7)": 1,
+          "('ordinary', 5)": 1,
+          "('ordinary', 4)": 5,
+          "('ordinary', 3)": 1
+        },
+        "target_subbatches": {
+          "('protected', 8)": 78,
+          "('ordinary', 8)": 226,
+          "('protected', 7)": 1,
+          "('protected', 6)": 3,
+          "('protected', 3)": 2,
+          "('protected', 2)": 1,
+          "('protected', 1)": 3,
+          "('ordinary', 7)": 1,
+          "('ordinary', 5)": 1,
+          "('ordinary', 4)": 5,
+          "('ordinary', 3)": 1
+        },
+        "transitions": 0
+      },
+      "peak_allocated": 24236399616
+    },
+    {
+      "method": "adaptive",
+      "repeat": 2,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 5540,
+            "window_tokens_per_second": 277.0,
+            "window_completed_requests": 37,
+            "mean_response_completed_window": 9.702609641792101,
+            "p95_response_completed_window": 16.146643904037774,
+            "mean_chunk_gap_seconds": 0.5472905742265131,
+            "mean_ttft_completed_window": 1.8589067067573402,
+            "mean_admitted_service_completed_window": 8.187378108740557,
+            "verified_batches_in_window": 61,
+            "all_offered_requests": 56,
+            "all_offered_mean_response": 9.10865287831153,
+            "all_offered_useful_tokens": 8440,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 2955,
+            "window_tokens_per_second": 147.75,
+            "window_completed_requests": 17,
+            "mean_response_completed_window": 18.30584104906987,
+            "p95_response_completed_window": 26.121219851076603,
+            "mean_chunk_gap_seconds": 0.8676668491231491,
+            "mean_ttft_completed_window": 5.162315032992731,
+            "mean_admitted_service_completed_window": 13.481705410816872,
+            "verified_batches_in_window": 48,
+            "all_offered_requests": 131,
+            "all_offered_mean_response": 46.809900016648314,
+            "all_offered_useful_tokens": 18806,
+            "transitions": 90
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 187,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 85,
+          "('ordinary', 8)": 217,
+          "('protected', 7)": 3,
+          "('protected', 6)": 1,
+          "('protected', 5)": 1,
+          "('protected', 4)": 3,
+          "('protected', 3)": 1,
+          "('protected', 2)": 3,
+          "('protected', 1)": 1,
+          "('ordinary', 6)": 1,
+          "('ordinary', 4)": 6,
+          "('ordinary', 3)": 1,
+          "('ordinary', 2)": 1,
+          "('ordinary', 1)": 3
+        },
+        "target_subbatches": {
+          "('protected', 8)": 85,
+          "('ordinary', 8)": 168,
+          "('ordinary', 1)": 82,
+          "('ordinary', 5)": 7,
+          "('ordinary', 7)": 22,
+          "('ordinary', 6)": 16,
+          "('ordinary', 2)": 8,
+          "('ordinary', 4)": 11,
+          "('protected', 7)": 3,
+          "('protected', 6)": 1,
+          "('protected', 5)": 1,
+          "('protected', 4)": 3,
+          "('protected', 3)": 1,
+          "('protected', 2)": 3,
+          "('protected', 1)": 1,
+          "('ordinary', 3)": 1
+        },
+        "transitions": 90
+      },
+      "peak_allocated": 24051661312
+    },
+    {
+      "method": "xp",
+      "repeat": 2,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 5083,
+            "window_tokens_per_second": 254.15,
+            "window_completed_requests": 37,
+            "mean_response_completed_window": 9.470578016725847,
+            "p95_response_completed_window": 14.900205176789314,
+            "mean_chunk_gap_seconds": 0.5727772075791073,
+            "mean_ttft_completed_window": 2.0969331727514193,
+            "mean_admitted_service_completed_window": 7.714187068323529,
+            "verified_batches_in_window": 55,
+            "all_offered_requests": 56,
+            "all_offered_mean_response": 8.863394107702854,
+            "all_offered_useful_tokens": 7863,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 5215,
+            "window_tokens_per_second": 260.75,
+            "window_completed_requests": 31,
+            "mean_response_completed_window": 18.77503008613243,
+            "p95_response_completed_window": 27.42787426803261,
+            "mean_chunk_gap_seconds": 0.7783721374835934,
+            "mean_ttft_completed_window": 9.192522392232693,
+            "mean_admitted_service_completed_window": 9.923202746532738,
+            "verified_batches_in_window": 57,
+            "all_offered_requests": 146,
+            "all_offered_mean_response": 40.49475693957535,
+            "all_offered_useful_tokens": 21588,
+            "transitions": 0
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 202,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 81,
+          "('ordinary', 8)": 222,
+          "('protected', 6)": 1,
+          "('protected', 5)": 2,
+          "('protected', 4)": 1,
+          "('protected', 3)": 1,
+          "('protected', 1)": 8,
+          "('ordinary', 6)": 2,
+          "('ordinary', 4)": 1,
+          "('ordinary', 3)": 1,
+          "('ordinary', 2)": 1,
+          "('ordinary', 1)": 1
+        },
+        "target_subbatches": {
+          "('protected', 8)": 81,
+          "('ordinary', 8)": 222,
+          "('protected', 6)": 1,
+          "('protected', 5)": 2,
+          "('protected', 4)": 1,
+          "('protected', 3)": 1,
+          "('protected', 1)": 8,
+          "('ordinary', 6)": 2,
+          "('ordinary', 4)": 1,
+          "('ordinary', 3)": 1,
+          "('ordinary', 2)": 1,
+          "('ordinary', 1)": 1
+        },
+        "transitions": 0
+      },
+      "peak_allocated": 24005574656
+    },
+    {
+      "method": "ds",
+      "repeat": 2,
+      "summary": {
+        "start": 8.0,
+        "end": 28.0,
+        "classes": {
+          "protected": {
+            "window_useful_tokens": 5268,
+            "window_tokens_per_second": 263.4,
+            "window_completed_requests": 39,
+            "mean_response_completed_window": 8.789178585490355,
+            "p95_response_completed_window": 14.105380977969617,
+            "mean_chunk_gap_seconds": 0.47488904429025,
+            "mean_ttft_completed_window": 2.1646811378498874,
+            "mean_admitted_service_completed_window": 6.951532470504156,
+            "verified_batches_in_window": 59,
+            "all_offered_requests": 60,
+            "all_offered_mean_response": 8.57395746857704,
+            "all_offered_useful_tokens": 8394,
+            "transitions": 0
+          },
+          "ordinary": {
+            "window_useful_tokens": 3006,
+            "window_tokens_per_second": 150.3,
+            "window_completed_requests": 17,
+            "mean_response_completed_window": 19.774792317602344,
+            "p95_response_completed_window": 27.793546672910452,
+            "mean_chunk_gap_seconds": 0.9126001781750336,
+            "mean_ttft_completed_window": 4.447179057772326,
+            "mean_admitted_service_completed_window": 15.657560890156995,
+            "verified_batches_in_window": 52,
+            "all_offered_requests": 129,
+            "all_offered_mean_response": 60.65829079715506,
+            "all_offered_useful_tokens": 19108,
+            "transitions": 129
+          }
+        },
+        "limitation": "Window completion latency is censored: also report all-offered latency including drain; prefill tokens included in useful throughput"
+      },
+      "audit": {
+        "passed": true,
+        "requests": 189,
+        "unique_sources": 128,
+        "peak_resident": 32,
+        "proposal_batches": {
+          "('protected', 8)": 87,
+          "('ordinary', 8)": 323,
+          "('protected', 7)": 3,
+          "('protected', 6)": 2,
+          "('protected', 4)": 1,
+          "('protected', 3)": 3,
+          "('protected', 2)": 2,
+          "('protected', 1)": 2,
+          "('ordinary', 7)": 2,
+          "('ordinary', 6)": 4,
+          "('ordinary', 5)": 1,
+          "('ordinary', 4)": 3,
+          "('ordinary', 2)": 1,
+          "('ordinary', 1)": 5
+        },
+        "target_subbatches": {
+          "('protected', 8)": 87,
+          "('ordinary', 8)": 77,
+          "('ordinary', 1)": 359,
+          "('ordinary', 6)": 87,
+          "('ordinary', 7)": 125,
+          "('ordinary', 2)": 35,
+          "('ordinary', 4)": 8,
+          "('ordinary', 5)": 32,
+          "('ordinary', 3)": 4,
+          "('protected', 7)": 3,
+          "('protected', 6)": 2,
+          "('protected', 4)": 1,
+          "('protected', 3)": 3,
+          "('protected', 2)": 2,
+          "('protected', 1)": 2
+        },
+        "transitions": 129
+      },
+      "peak_allocated": 23923052032
+    }
+  ],
+  "scope": "Closed-loop request ratio and full proposal batches; Target subgroups reported; not physical SM proof"
+}

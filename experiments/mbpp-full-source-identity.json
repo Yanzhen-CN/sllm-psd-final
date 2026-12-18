@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "repo": "google-research-datasets/mbpp",
+  "config": "full",
+  "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "files": {
+    "train": {"path": "train-00000-of-00001.parquet", "size_bytes": 87223, "sha256": "09d125ca31edacb7800be8c67c45abff618faf0214ff551291817d06bdb914ae", "rows": 374},
+    "validation": {"path": "validation-00000-of-00001.parquet", "size_bytes": 25144, "sha256": "3f0ec060987432d99fe8fb409d31e6c67445b208a01741c5583517c80a10fe80", "rows": 90},
+    "test": {"path": "test-00000-of-00001.parquet", "size_bytes": 115824, "sha256": "566fd53060ffba5766dace1d1e2f4c38906781526de222b0dfbdbc325b696c77", "rows": 500}
+  },
+  "test_usage": "Exclusion by task ID and normalized prompt only; no generation or task-test execution.",
+  "scope": "Additional non-test source, separate from original sanitized snapshot; not a frozen experimental selection."
+}

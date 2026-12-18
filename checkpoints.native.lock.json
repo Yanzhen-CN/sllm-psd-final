@@ -1,0 +1,12 @@
+{
+  "models": {
+    "target": {"repo": "Qwen/Qwen3-8B", "revision": "b968826d9c46dd6066d109eabc6255188de91218"},
+    "dflash_b16": {"repo": "z-lab/Qwen3-8B-DFlash-b16", "revision": "9b41424b7109f9c5413454f481b09a82b85333f4"},
+    "xpress": {"repo": "UIUC-SSAIL/Qwen3-8B-XPress-b16", "revision": "39ab6e7ffbd0eb95b98ae799203434c98c734673"},
+    "dflare": {"repo": "AngelSlim/Qwen3-8b-dflare", "revision": "55e2c8d86d76ce1e79fa3b8642c7f80091285a82"}
+  },
+  "sources": {
+    "xPress": "e036c1bc52ae05585ce03476cc2307b23019f772",
+    "AngelSlim": "1d9525eb05535258b4f4eb2580b13bc5defa0a2c"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-10-11",
+  "repositories": [
+    {
+      "name": "dflash",
+      "url": "https://github.com/z-lab/dflash.git",
+      "commit": "07ebd93db9f472af339b644bb70221ad8428328a",
+      "local_path": "third_party/dflash",
+      "license": "MIT",
+      "role": "Official DFlash reference and standalone benchmark"
+    },
+    {
+      "name": "DeepSpec",
+      "url": "https://github.com/deepseek-ai/DeepSpec.git",
+      "commit": "005e03b81cec38b7da6399833d609ee89a2587f2",
+      "local_path": "third_party/DeepSpec",
+      "license": "MIT",
+      "role": "DSpark and DFlash training/evaluation reference"
+    },
+    {
+      "name": "xPress",
+      "url": "https://github.com/Supercomputing-System-AI-Lab/xPress.git",
+      "commit": "e036c1bc52ae05585ce03476cc2307b23019f772",
+      "local_path": "third_party/xPress",
+      "license": "NOASSERTION",
+      "role": "Initial vLLM anchor for AR/DFlash/DSpark/xPress comparisons"
+    },
+    {
+      "name": "AngelSpec",
+      "url": "https://github.com/Tencent/AngelSpec.git",
+      "commit": "d3412bed231025ea85d35dbf5e0af44f1ac62a5b",
+      "local_path": "third_party/AngelSpec",
+      "license": "Apache-2.0",
+      "role": "DFlash/DFlare/DSpark training integration reference"
+    },
+    {
+      "name": "AngelSlim",
+      "url": "https://github.com/Tencent/AngelSlim.git",
+      "commit": "1d9525eb05535258b4f4eb2580b13bc5defa0a2c",
+      "local_path": "third_party/AngelSlim",
+      "license": "Apache-2.0",
+      "role": "Native DFlare inference and paired DFlash reference"
+    }
+  ],
+  "unavailable": [
+    {
+      "name": "DPara",
+      "attempted_url": "https://github.com/OpenBMB/DPara.git",
+      "status": "repository_not_found",
+      "checked_at": "2026-10-11"
+    }
+  ]
+}

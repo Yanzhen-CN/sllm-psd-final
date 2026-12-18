@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "scope": "expanded_fixed_integration_profile",
+  "modes": [
+    "dflash",
+    "native",
+    "seed",
+    "markov",
+    "xpress",
+    "dflash_b7",
+    "dspark_b7"
+  ],
+  "repetitions": 7,
+  "max_new_tokens": 512,
+  "batches": 9,
+  "torch_version": "2.9.1+cu128",
+  "transformers_version": "5.10.2",
+  "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "selection": "experiments/expanded-profile-selection.json",
+  "selection_sha256": "bc39a775806398c41cc0ed350983919a92fa5246198a72cb9f917617d3bdfe9c",
+  "asset_plan": "experiments/expanded-asset-plan.json",
+  "asset_plan_sha256": "53e3ee6b4ba4412d3bba4f81fa2b20b19977f945cd290e5c96a4ee31c693e627",
+  "inputs_sha256": {
+    "src/sllm_psd/static_composition_run.py": "3e59e4b8a86e22b6f557fd5a8780f58105363fe72ea19ba2d92dda5c0db52a50",
+    "src/sllm_psd/dflare_recovery_bridge.py": "d9d6b57167111a56756ffd4d44310252048e45154e073a29356f07f79cc7f601",
+    "src/sllm_psd/static_checkpoint_binding.py": "eac2e9b761ac6bba556faa9eb9a4d2b7fc89996084cb2caa0ba558e9505c059a",
+    "src/sllm_psd/native_imports.py": "3f0119c715c51e6a330eb0fbc8fa5556557f99832e8c0706db42d5601b076e28",
+    "src/sllm_psd/native_round_trace.py": "4feba629f6283286bf2e95830abb7684f01a3e126f5eb2aaf603963e77c8b52a",
+    "src/sllm_psd/decode_trace.py": "a1bd211698cce8963a272df88368301fbc4fabf549d7767b8edcd54b57cf1e44",
+    "src/sllm_psd/cohort_plan.py": "4c0c3ee1f1964b1f238bf2603fbd723a3cb4aaae3c278cfdbfa1b94cb3719c91",
+    "src/sllm_psd/data.py": "88b51cec0f36ca02cbd631d1b42020cc9be49c0195cfa5c8cb650bb884a1a6f3",
+    "repos.lock.yaml": "6d60d9e520834cbadaae9a384072c6e68e5871c8d227eee484dd9a059905c03b",
+    "checkpoints.native.lock.json": "265df0f635771bee2aa51452abf81e483f7f867b916b974904a5fb9604adda48",
+    "checkpoints.expansion.lock.json": "c7cb977665471948a58f0e0035eba1a52246287c50c6963afadaa695c3d941ab",
+    "experiments/mechanism-integration-identities.json": "2f40964f4cbcc29b92752baf1c7339bfec9ed082df3c92a2ecb39f16c4a4d64a",
+    "experiments/static-composition-target-identity.json": "6b2d685b99d30a7325249c375578a28f6414041c4eca88bccf2e0e97c243041c",
+    "src/sllm_psd/integration_profile.py": "ce86110420d198405673d95661e9e8771bd9e824ef93cca98392721a58b0f522",
+    "experiments/integration-dflash-identity.json": "9e9b5e71fd4b9f747d52ffb977c75c0592cf89e728a457ebd56b10e66e013bbd",
+    "scripts/prepare_integration_models.py": "afda428b00fa6b6673e449072549b938f29342321c10e68caedd96b490aa8506",
+    "scripts/prepare_static_models.py": "f778a3af901cd995f984754d251b07d26e4099849fcab42418bbd71f38368fb0",
+    "scripts/insomnia_integration_profile.sbatch": "d47b9b2e3a84cce7abaf25b83781b07b22fd29f9abd6993b726fac5fa0f94cc4",
+    "src/sllm_psd/expanded_profile.py": "927cb87559052037c6a6bd7ce26ee8fdca9dc5d1938364ce31223eaaa50b6cf4",
+    "src/sllm_psd/deepspec_native_session.py": "98679d722076004745585952a82078858e5108ee6cd2a83699fd2e8b641f5926",
+    "src/sllm_psd/deepspec_native_trace.py": "530181f2726ea48523ea93c7faa39b960747622393b25fcf4340e06b453f409d",
+    "src/sllm_psd/pinned_asset_cache.py": "9cca58ba81474f96e7e2ee5a46841f3152c784918e8bc3ea963acfc9a8d141b5",
+    "src/sllm_psd/native_regression.py": "b385b4d10bd1d1427821dba7515935e068688f7aea24cc7137617f0d33f1be9c",
+    "experiments/deepspec-native-b7-identities.json": "25876e3fc95634b29420bac6e3be56039593ccb66d4b2e29ca25236a7b378804",
+    "checkpoints.deepspec.lock.json": "a34c202c91d7fe198e5bf3c01df1e4800658748190b1ae95265b37422e75f6d7",
+    "scripts/acquire_profile_assets.py": "ee8b939387671d9680060b4144ee4b5ccb9e53d2af3d3b8cf9b462a4be582427",
+    "scripts/insomnia_expanded_assets.sbatch": "0b591f1ab61f748f369ae922c72d5d679af724437ddba888ad9d3ec3bc8bce50",
+    "scripts/insomnia_expanded_profile.sbatch": "bb161f1df018b1e2bdca86efe7de26f7a775be92790fcec4fc3608d9ad11dfc1",
+    "src/sllm_psd/deepspec_native_session_recovery.py": "44b77e7d6f147473069a8ae261e34e3bf4003b19cc1f36fb0dca1323c1788a30",
+    "src/sllm_psd/expanded_profile_recovery.py": "3e91a08f2369ee3c553dd051542d740c4489b24a0413bf59d4d89d95869cf656",
+    "scripts/insomnia_expanded_assets_recovery.sbatch": "7d68ae819f467e12e621778b2118b278f91feb1e564344c46475f64c6b16caec",
+    "scripts/insomnia_expanded_profile_recovery.sbatch": "706cf0b155adbfa22c44796ef0c726e79ea9b6eb07e3624de815c067cc8d2911",
+    "src/sllm_psd/expanded_profile_common_stop.py": "7e00a776f143cde4a18896be5a1d7d8afd22cc8a6ffdf9861a6cb0aa60d1fa37",
+    "scripts/insomnia_expanded_profile_common_stop.sbatch": "ade6883674c5cfdd6aa60e514864d13715229f9f29392ad11a484bcc3d625e2f"
+  },
+  "counts": {
+    "main_requests": 208,
+    "gsm_expanded": 128,
+    "mbpp_full_extension": 64,
+    "original_reserved": 16,
+    "future_discovery": 192,
+    "future_test": 192,
+    "batches": 9,
+    "main_calls": 13194,
+    "regression_calls": 144
+  },
+  "resource_budget": {
+    "asset_cpu_jobs": 1,
+    "asset_cpu_hours_max": 2,
+    "gpu_jobs_max": 9,
+    "gpu_hours_max": 18,
+    "gpus_per_job": 1,
+    "cpu_per_gpu_job": 8,
+    "memory_gib": 48,
+    "time_limit_minutes": 120,
+    "serial": true
+  },
+  "primary": "Four source-stratified latency contrasts: xpress vs DFlash b16 and native DFlare on GSM expanded128/MBPP full64; paired request bootstrap98.75% intervals (Bonferroni family4), all requests retained; no optional stopping",
+  "source_scope": "Original reserved16 reported separately; full MBPP not same-population sanitized confirmation; cross-output differences limit speed attribution",
+  "scheduler_enabled": false,
+  "recovery": {
+    "parent": "R24",
+    "scope": "Controlled EOS in engineering regression only; reuse verified CPU assets and unchanged performance matrix.",
+    "stop_policy": {
+      "stock_deepspec_stop_ids": [
+        151645,
+        151643
+      ],
+      "controlled_stop_ids": [
+        151645
+      ]
+    }
+  }
+}

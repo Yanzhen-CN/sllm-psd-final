@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sllm-psd"
+version = "0.1.0"
+description = "Resource-aware mechanism allocation for batched speculative decoding"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+data = ["datasets>=4,<6", "huggingface-hub>=0.34,<2"]
+
+[project.scripts]
+sllm-psd = "sllm_psd.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

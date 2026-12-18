@@ -1,0 +1,75 @@
+{
+  "scope": "R40 existing validated mechanism paths; separate resources with GQA-aware logical arithmetic; not identical paper environment",
+  "requests": [
+    "gsm8k/train/3136",
+    "gsm8k/train/1385",
+    "gsm8k/train/2419",
+    "gsm8k/train/6200",
+    "mbpp/train/689",
+    "mbpp/train/957",
+    "mbpp/train/860",
+    "mbpp/train/842"
+  ],
+  "modes": [
+    "dflash",
+    "native",
+    "dspark_b7",
+    "xpress_r4",
+    "dflash_b7"
+  ],
+  "allowed_gpu_names": [
+    "NVIDIA L40"
+  ],
+  "gpus": 1,
+  "max_wall_seconds": 7200,
+  "normal_repeats": 7,
+  "warmups_per_request": 3,
+  "stage_passes": 1,
+  "compute_passes": 1,
+  "main_calls": 480,
+  "engineering_calls": 20,
+  "max_new_tokens": 512,
+  "eos": [
+    151645
+  ],
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "execution": "eager; no new training or transplanted head",
+  "runtime_receipt_sha256": "89fc0000417d979f0fea6309af7afdd51b23b7e57272960718f32341ace1959f",
+  "inputs_lf_sha256": {
+    "src/sllm_psd/paper_baseline_resources.py": "df872d9cf28d903e4ffe5fbf20b26de4b3c3f8e9538e137525633336d61d968a",
+    "src/sllm_psd/stage_compute_audit.py": "1622d7d1680fb744539e4eb19bafbf23854bc11c54df0251ecc3580538a9a0c5",
+    "scripts/audit_paper_baseline_resources.py": "7e99a2504f548b13db577e8fe6e45e36a571a8ac80d8388441b8f6c8d071db82",
+    "scripts/insomnia_paper_baseline_resources.sbatch": "d65000ba1d7b8517c4fe912ccb4ed1467cd4084f05a813f12828fa976328dcf9",
+    "experiments/paper-baseline-resources-reference.json": "d5907d47c831e658901bd100e170041c87092e8c726ee603894f759455c6ee9d",
+    "src/sllm_psd/paper_baseline_profile.py": "f84c4e8c6020f3b80caea19b0dfdc44f46fd5ddfdee8e6298f23fe4f3252c307",
+    "src/sllm_psd/native_round_trace.py": "4feba629f6283286bf2e95830abb7684f01a3e126f5eb2aaf603963e77c8b52a",
+    "src/sllm_psd/decode_trace.py": "a1bd211698cce8963a272df88368301fbc4fabf549d7767b8edcd54b57cf1e44",
+    "src/sllm_psd/expanded_profile.py": "927cb87559052037c6a6bd7ce26ee8fdca9dc5d1938364ce31223eaaa50b6cf4",
+    "src/sllm_psd/integration_profile.py": "ce86110420d198405673d95661e9e8771bd9e824ef93cca98392721a58b0f522",
+    "src/sllm_psd/deepspec_native_session_recovery.py": "44b77e7d6f147473069a8ae261e34e3bf4003b19cc1f36fb0dca1323c1788a30",
+    "src/sllm_psd/expanded_profile_common_stop.py": "7e00a776f143cde4a18896be5a1d7d8afd22cc8a6ffdf9861a6cb0aa60d1fa37",
+    "src/sllm_psd/expanded_profile_recovery.py": "3e91a08f2369ee3c553dd051542d740c4489b24a0413bf59d4d89d95869cf656",
+    "src/sllm_psd/static_composition_run.py": "3e59e4b8a86e22b6f557fd5a8780f58105363fe72ea19ba2d92dda5c0db52a50",
+    "repos.lock.yaml": "6d60d9e520834cbadaae9a384072c6e68e5871c8d227eee484dd9a059905c03b",
+    "experiments/expanded-asset-plan.json": "53e3ee6b4ba4412d3bba4f81fa2b20b19977f945cd290e5c96a4ee31c693e627",
+    "src/sllm_psd/paper_baseline_resources_gqa.py": "e5c2544864134054a12e181e1ac9048f42b522b07ad09c3dc5ffaa1238dc8a38",
+    "src/sllm_psd/author_compute_audit.py": "a36efbbe790c48c5e37a8086c53a12de92940049f88fc2e36483e81d1bd164e8",
+    "scripts/audit_paper_baseline_resources_gqa.py": "eb6f19f7e821a6a92c85234c9c8956f75b2804f76304b8937f15d7aafe9d2e34",
+    "scripts/insomnia_paper_baseline_resources_gqa.sbatch": "b8a3ac7baf7a039c8a6a4f5988d4d81e0ba45dbfaa5c26bff4603b95b7cac5da"
+  },
+  "future_requests_used": 0,
+  "excluded": [
+    "DPara pilot",
+    "DSpark production allocator",
+    "unvalidated combinations"
+  ],
+  "prior_reference_policy": "Within new run exact output/acceptance equivalence required across all passes; record R29 correspondence, but do not require cross-GPU bitwise equivalence or pool absolute timing",
+  "failure_policy": "Stop on runtime/source/weight mismatch or changed output/acceptance/work. Independent Slurm/raw audit before reporting new results.",
+  "parent_failed_job": "13914687",
+  "adjustments": [
+    "Same existing AngelSlim DFlash/DFlare, DeepSpec DSpark and matched xPress paths as audited B1 work",
+    "No standalone dflash benchmark cache migration",
+    "Only separate FLOP diagnostic changes: GQA-aware formula and failure evidence; normal generation unchanged"
+  ]
+}

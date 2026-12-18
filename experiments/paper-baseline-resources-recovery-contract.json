@@ -1,0 +1,12 @@
+{
+  "scope": "R38 data layout recovery; unchanged R37 intact model generation and separated measurement passes",
+  "parent_job": "13914552",
+  "parent_contract_sha256": "654b91ccdf7e3ac53f0d6f4d556eef550bdacac29f9a8e2018110b96afa8b362",
+  "cpu_layout_receipt_sha256": "b5a04de3e60a82fc9b53daac4ede667c33d5505eae0174dd3638cef1600b59c7",
+  "inputs_lf_sha256": {
+    "scripts/insomnia_paper_baseline_resources_recovery.sbatch": "9bdd52e414a53ece20e9959d25d23f1e263c295fa831617c0924b554c07813d2"
+  },
+  "gpus": 1,
+  "max_wall_seconds": 7200,
+  "asset_policy": "reuse existing verified assets; no downloads or training"
+}

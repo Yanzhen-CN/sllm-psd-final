@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-10-30T18:56:42.147193+00:00",
+  "models": {
+    "target": {
+      "repo": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "dflash": {
+      "repo": "deepseek-ai/dflash_qwen3_8b_block7",
+      "revision": "9e44dbbb6cb68b0c943abf9c5fc3c17c00897cdf"
+    },
+    "dspark": {
+      "repo": "deepseek-ai/dspark_qwen3_8b_block7",
+      "revision": "03326e5043815da1f81b109078b2889737c26017"
+    }
+  }
+}

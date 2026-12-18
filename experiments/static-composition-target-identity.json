@@ -1,0 +1,95 @@
+{
+  "repo": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "status": "pinned_public_metadata_verified",
+  "api_response_sha256": "78a939d39eaa28e9a9cfc773d327ca8d63863b926f5f29c92fc617649ef4130d",
+  "config_response_sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+  "config": {
+    "architectures": [
+      "Qwen3ForCausalLM"
+    ],
+    "model_type": "qwen3",
+    "vocab_size": 151936,
+    "hidden_size": 4096,
+    "intermediate_size": 12288,
+    "num_hidden_layers": 36,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 8,
+    "torch_dtype": "bfloat16"
+  },
+  "files": [
+    {
+      "name": "config.json",
+      "size_bytes": 728,
+      "git_blob_id": "d46195ac87f837ad233d02b2f80f148bf7c005e0",
+      "lfs_sha256": null
+    },
+    {
+      "name": "generation_config.json",
+      "size_bytes": 239,
+      "git_blob_id": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+      "lfs_sha256": null
+    },
+    {
+      "name": "merges.txt",
+      "size_bytes": 1671853,
+      "git_blob_id": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+      "lfs_sha256": null
+    },
+    {
+      "name": "model-00001-of-00005.safetensors",
+      "size_bytes": 3996250744,
+      "git_blob_id": "8d46cf470aff053c27fd6d956d4d69af9460bd2a",
+      "lfs_sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f"
+    },
+    {
+      "name": "model-00002-of-00005.safetensors",
+      "size_bytes": 3993160032,
+      "git_blob_id": "e726a2bcb3b100cba7ae899689cc029d8a08b20c",
+      "lfs_sha256": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282"
+    },
+    {
+      "name": "model-00003-of-00005.safetensors",
+      "size_bytes": 3959604768,
+      "git_blob_id": "c94db38adbcb837246c797986365b8e4603ef3ac",
+      "lfs_sha256": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836"
+    },
+    {
+      "name": "model-00004-of-00005.safetensors",
+      "size_bytes": 3187841392,
+      "git_blob_id": "a6c92dd09e29e1f72271e087f89ee033b321101c",
+      "lfs_sha256": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a"
+    },
+    {
+      "name": "model-00005-of-00005.safetensors",
+      "size_bytes": 1244659840,
+      "git_blob_id": "7bbb0cbc623d70925a3a82b301a99cb52ac9ed5b",
+      "lfs_sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size_bytes": 32878,
+      "git_blob_id": "2b85c00f1b118961cd7a477e2bba0fe197a4ce1a",
+      "lfs_sha256": null
+    },
+    {
+      "name": "tokenizer.json",
+      "size_bytes": 11422654,
+      "git_blob_id": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+      "lfs_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size_bytes": 9732,
+      "git_blob_id": "417d038a63fa3de29cfde265caedae14d1a58d92",
+      "lfs_sha256": null
+    },
+    {
+      "name": "vocab.json",
+      "size_bytes": 2776833,
+      "git_blob_id": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "lfs_sha256": null
+    }
+  ],
+  "scope": "Pinned target/tokenizer metadata; no tensor data downloaded"
+}

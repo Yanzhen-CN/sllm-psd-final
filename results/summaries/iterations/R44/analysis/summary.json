@@ -1,0 +1,47 @@
+{
+  "requests": 8,
+  "calls": 192,
+  "independent_record_audit_passed": true,
+  "full_paper_reproduction": false,
+  "outputs_equal_prior_dspark": 0,
+  "same_variant_serial_overlap_outputs_equal": 8,
+  "reference_job": "13919387",
+  "candidate_job": "13924389",
+  "reference_note": "Same ins035 L40 and requests, separate allocation; six new candidates vs DSpark seven; outputs differ, so not identical-generation workload",
+  "paired_latency_change_vs_dspark_pct": 70.99675648665304,
+  "paired_latency_change_vs_serial_pct": -4.062159938402287,
+  "modes": {
+    "dspark_b7": {
+      "seconds": 3.359117274885648,
+      "tps": 117.14473953856246,
+      "generated": 386.375,
+      "rounds": 66.375,
+      "progress": 5.917739835885559,
+      "memory_gib": 19.92656672000885
+    },
+    "dpara_serial": {
+      "seconds": 5.935970619619184,
+      "tps": 66.2794755670794,
+      "generated": 389.375,
+      "rounds": 115.125,
+      "progress": 3.4106547397441167,
+      "memory_gib": 19.914881467819214
+    },
+    "dpara_overlap": {
+      "seconds": 5.694044617113832,
+      "tps": 69.08343554914931,
+      "generated": 389.375,
+      "rounds": 115.125,
+      "progress": 3.4106547397441167,
+      "memory_gib": 19.91517972946167
+    },
+    "old_misaligned": {
+      "seconds": 11.468168471874378,
+      "tps": 33.677918013320294,
+      "generated": 386.375,
+      "rounds": 230.25,
+      "progress": 1.6736245406992722,
+      "memory_gib": 19.922615110874176
+    }
+  }
+}

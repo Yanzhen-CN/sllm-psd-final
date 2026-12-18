@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "records": 1224,
+  "journal_sha256": "2697b0319eaad21f57b3cc5c2409d6abce83cd52c5c592c213283e76407f0c55",
+  "cohort_sha256": "52beff0acc72ca7e0d0860c1288e2ac2068ebfee3560feb352821b261e847d3f",
+  "device": "NVIDIA L40S",
+  "results": {
+    "gsm8k|xpress": {
+      "unique_requests": 128,
+      "repeats": 3,
+      "mean_request_seconds": 1.0791714096364253,
+      "mean_request_seconds_CI95": [
+        1.0385279714828055,
+        1.1201188719814432
+      ],
+      "pooled_tokens_per_second": 218.4691170417773,
+      "pooled_tokens_per_second_CI95": [
+        211.9613378586713,
+        224.859814578361
+      ],
+      "mean_output_tokens": 235.765625,
+      "resource_subset_N": 8,
+      "supported_flops_per_useful_token": 31652744094.915485
+    },
+    "gsm8k|ds_full": {
+      "unique_requests": 128,
+      "repeats": 3,
+      "mean_request_seconds": 1.7227990354901217,
+      "mean_request_seconds_CI95": [
+        1.6732884478785006,
+        1.7714071056304417
+      ],
+      "pooled_tokens_per_second": 136.83219583004674,
+      "pooled_tokens_per_second_CI95": [
+        134.85807011344224,
+        138.77818358410832
+      ],
+      "mean_output_tokens": 235.734375,
+      "resource_subset_N": 8,
+      "supported_flops_per_useful_token": 25580010639.229893
+    },
+    "gsm8k|ds_confidence": {
+      "unique_requests": 128,
+      "repeats": 3,
+      "mean_request_seconds": 1.796681678248812,
+      "mean_request_seconds_CI95": [
+        1.7376619126489459,
+        1.8575363019551636
+      ],
+      "pooled_tokens_per_second": 131.40544196460868,
+      "pooled_tokens_per_second_CI95": [
+        128.66538319594406,
+        134.01963578368705
+      ],
+      "mean_output_tokens": 236.09375,
+      "resource_subset_N": 8,
+      "supported_flops_per_useful_token": 25254570503.324455
+    }
+  },
+  "resource_audit": {
+    "passed": true,
+    "records": 144,
+    "journal_sha256": "36658151bc732950fe24aae7ddc0ffbf74026689665967b3272e379379a06c8c",
+    "device": "NVIDIA L40S",
+    "source_ids": [
+      "gsm8k/train/0",
+      "gsm8k/train/3358",
+      "gsm8k/train/3531",
+      "gsm8k/train/3610",
+      "gsm8k/train/4351",
+      "gsm8k/train/4879",
+      "gsm8k/train/6702",
+      "gsm8k/train/6807"
+    ],
+    "repeats": 3,
+    "cap": 256,
+    "function_sha256": {
+      "xpress_generate": "f5e4a40b6a338f933c95e50651eef779970e1bfcfd0ee4774c0da0cdc795fdd2",
+      "ds_generate": "fd07d3f1ba073ca9f7b8ea292e24324b9ae7b7c10b3c6a63d1080fc587db0a1a",
+      "ds_loop": "802f80d18f22c1315462241d6c5957461368b41d5f779e57d59ef8d175cb07bd",
+      "ds_propose": "48ada0d7f59996fa1fb72fec4f30d409ee538e075ce60c59319de689f52ababa",
+      "ds_update": "245a5130d5a557748e1bd464ebef0a767a9880013d57f1f3011706fec88ea093",
+      "ds_verify": "4fe79758b6cfccd86a6dc830633ca4f1c45550aeebbd3a50ec92bd18d38bcd9a"
+    },
+    "results": {
+      "xpress": {
+        "mean_request_seconds": 1.0524935955375743,
+        "mean_new_tokens": 229.25,
+        "pooled_new_tokens_per_second": 217.81605225151768,
+        "mean_verify_rounds": 20.5,
+        "mean_query_positions": 328,
+        "shortened_calls": 0,
+        "mean_supported_flops": 7256391583759.375,
+        "supported_flops_per_useful_token": 31652744094.915485,
+        "mean_supported_flops_by_stage": {
+          "draft_backbone": 707858454311.75,
+          "jacobi_refiner": 103820890112,
+          "other": 384108593152,
+          "target_prefill": 1095343155084.75,
+          "target_verify": 4965260491098.875
+        },
+        "mean_stage_stream_ms": {
+          "draft_backbone": 132.9604759812355,
+          "jacobi_refiner": 12.87055998109281,
+          "target_prefill": 38.725775718688965,
+          "target_verify": 824.0841646194458
+        },
+        "memory_peak_allocated_gib": 19.58036231994629,
+        "memory_max_increment_gib": 0.08921241760253906,
+        "repeat_mean_seconds": [
+          1.0567089428659528,
+          1.0510401409701444,
+          1.0497317027766258
+        ]
+      },
+      "ds_full": {
+        "mean_request_seconds": 1.6883038771144736,
+        "mean_new_tokens": 230,
+        "pooled_new_tokens_per_second": 136.23139952334844,
+        "mean_verify_rounds": 32.75,
+        "mean_query_positions": 262,
+        "shortened_calls": 0,
+        "mean_supported_flops": 5883402447022.875,
+        "supported_flops_per_useful_token": 25580010639.229893,
+        "mean_supported_flops_by_stage": {
+          "confidence": 1995392,
+          "draft_backbone": 518692338693,
+          "draft_readout": 285338238976,
+          "markov_sampling": 17868471264,
+          "other": 1,
+          "target_prefill": 1095343155084.75,
+          "target_verify": 3966158247612.125
+        },
+        "mean_stage_stream_ms": {
+          "confidence": 0.6626559887081385,
+          "draft_backbone": 215.80744814872742,
+          "draft_readout": 56.67210826277733,
+          "markov_sampling": 28.248268224298954,
+          "target_prefill": 38.710400104522705,
+          "target_verify": 1323.5148630142212
+        },
+        "memory_peak_allocated_gib": 19.607319355010986,
+        "memory_max_increment_gib": 0.11616945266723633,
+        "repeat_mean_seconds": [
+          1.6948720346554182,
+          1.6859648121753708,
+          1.6840747845126316
+        ]
+      },
+      "ds_confidence": {
+        "mean_request_seconds": 1.7589684460156907,
+        "mean_new_tokens": 230,
+        "pooled_new_tokens_per_second": 130.75845704963163,
+        "mean_verify_rounds": 34.125,
+        "mean_query_positions": 255,
+        "shortened_calls": 52,
+        "mean_supported_flops": 5808551215764.625,
+        "supported_flops_per_useful_token": 25254570503.324455,
+        "mean_supported_flops_by_stage": {
+          "confidence": 2079168,
+          "draft_backbone": 537076337157.125,
+          "draft_readout": 297318088704,
+          "markov_sampling": 18618674256,
+          "other": 1,
+          "target_prefill": 1095343155084.75,
+          "target_verify": 3860192881393.75
+        },
+        "mean_stage_stream_ms": {
+          "confidence": 0.6909599856007844,
+          "draft_backbone": 224.8360276222229,
+          "draft_readout": 59.04152803122997,
+          "markov_sampling": 29.429032154381275,
+          "target_prefill": 38.72819232940674,
+          "target_verify": 1378.432020187378
+        },
+        "memory_peak_allocated_gib": 19.604872703552246,
+        "memory_max_increment_gib": 0.1137228012084961,
+        "repeat_mean_seconds": [
+          1.765938683762215,
+          1.7567224027006887,
+          1.7542442515841685
+        ]
+      }
+    },
+    "limitations": [
+      "8 development sources, no held-out generalization",
+      "Supported operator FLOPs, not complete hardware FLOPs or energy",
+      "Native B1 costs, not batched serving interference or switching cost",
+      "Both packages resident; memory not package-exclusive",
+      "Stage stream spans omit other work and include launch gaps",
+      "DS fixed confidence0.8 is not complete paper global allocator"
+    ]
+  },
+  "limitations": [
+    "Native B1, not batch32 serving",
+    "Supported operators only, fused SDPA omitted",
+    "Both packages resident",
+    "No new heldout generalization",
+    "Prompt bootstrap, repeats averaged within prompt; not serving-trace uncertainty"
+  ]
+}

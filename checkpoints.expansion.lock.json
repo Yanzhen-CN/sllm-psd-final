@@ -1,0 +1,161 @@
+{
+  "created_utc": "2026-10-30T20:35:28.715797+00:00",
+  "scope": "public metadata only; not downloaded or decoded",
+  "models": {
+    "assistant": {
+      "repo": "Qwen/Qwen3-0.6B",
+      "status": "public_metadata_resolved",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "gated": false,
+      "private": false,
+      "files": [
+        ".gitattributes",
+        "LICENSE",
+        "README.md",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model.safetensors",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "config": {
+        "model_type": "qwen3",
+        "architectures": [
+          "Qwen3ForCausalLM"
+        ],
+        "vocab_size": 151936,
+        "num_hidden_layers": 28,
+        "torch_dtype": "bfloat16"
+      }
+    },
+    "xpress": {
+      "repo": "UIUC-SSAIL/Qwen3-8B-XPress-b16",
+      "status": "public_metadata_resolved",
+      "revision": "39ab6e7ffbd0eb95b98ae799203434c98c734673",
+      "gated": false,
+      "private": false,
+      "files": [
+        ".gitattributes",
+        "config.json",
+        "model.safetensors",
+        "refiner_cotrain.pt"
+      ],
+      "config": {
+        "model_type": "qwen3",
+        "architectures": [
+          "Qwen3XPressModel"
+        ],
+        "vocab_size": 151936,
+        "block_size": 16,
+        "num_hidden_layers": 5,
+        "dtype": "bfloat16"
+      }
+    },
+    "xpress_markov": {
+      "repo": "UIUC-SSAIL/Qwen3-8B-Markov-b16",
+      "status": "public_metadata_resolved",
+      "revision": "088aed3849323461903050abf5db0c22a7168576",
+      "gated": false,
+      "private": false,
+      "files": [
+        ".gitattributes",
+        "config.json",
+        "model.safetensors",
+        "refiner_cotrain.pt"
+      ],
+      "config": {
+        "model_type": "qwen3",
+        "architectures": [
+          "Qwen3DSparkModel"
+        ],
+        "vocab_size": 151936,
+        "block_size": 16,
+        "num_hidden_layers": 5,
+        "dtype": "bfloat16"
+      }
+    },
+    "dflare": {
+      "repo": "AngelSlim/Qwen3-8b-dflare",
+      "status": "public_metadata_resolved",
+      "revision": "55e2c8d86d76ce1e79fa3b8642c7f80091285a82",
+      "gated": false,
+      "private": false,
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "config.json",
+        "model.safetensors"
+      ],
+      "config": {
+        "model_type": "qwen3",
+        "architectures": [
+          "QwenDFlareDraftModel"
+        ],
+        "vocab_size": 151936,
+        "block_size": 16,
+        "num_hidden_layers": 7,
+        "dtype": "bfloat16"
+      }
+    },
+    "eagle2_target": {
+      "repo": "Qwen/Qwen2-7B-Instruct",
+      "status": "public_metadata_resolved",
+      "revision": "f2826a00ceef68f0f2b946d945ecc0477ce4450c",
+      "gated": false,
+      "private": false,
+      "files": [
+        ".gitattributes",
+        "LICENSE",
+        "README.md",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "config": {
+        "model_type": "qwen2",
+        "architectures": [
+          "Qwen2ForCausalLM"
+        ],
+        "vocab_size": 152064,
+        "num_hidden_layers": 28,
+        "torch_dtype": "bfloat16"
+      }
+    },
+    "eagle2_draft": {
+      "repo": "yuhuili/EAGLE-Qwen2-7B-Instruct",
+      "status": "public_metadata_resolved",
+      "revision": "1b9c01aa0c354e16e38ac6dd6b2b0b230be31e9f",
+      "gated": false,
+      "private": false,
+      "files": [
+        ".gitattributes",
+        "LICENSE",
+        "README.md",
+        "config.json",
+        "figs/e3.gif",
+        "figs/eagle3r.jpg",
+        "figs/logo.png",
+        "pytorch_model.bin"
+      ],
+      "config": {
+        "model_type": "qwen2",
+        "architectures": [
+          "Qwen2ForCausalLM"
+        ],
+        "vocab_size": 152064,
+        "num_hidden_layers": 1,
+        "torch_dtype": "bfloat16"
+      }
+    }
+  }
+}

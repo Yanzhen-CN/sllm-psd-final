@@ -1,0 +1,2 @@
+# Logging dependency used by the unmodified xPress and DFlare benchmark CLIs.
+loguru==0.7.3

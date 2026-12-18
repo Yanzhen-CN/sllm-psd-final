@@ -1,0 +1,159 @@
+{
+  "models": {
+    "dflash": {
+      "repo": "deepseek-ai/dflash_qwen3_8b_block7",
+      "revision": "9e44dbbb6cb68b0c943abf9c5fc3c17c00897cdf",
+      "status": "pinned_public_metadata_verified",
+      "api_url": "https://huggingface.co/api/models/deepseek-ai/dflash_qwen3_8b_block7/revision/9e44dbbb6cb68b0c943abf9c5fc3c17c00897cdf?blobs=true",
+      "config_url": "https://huggingface.co/deepseek-ai/dflash_qwen3_8b_block7/resolve/9e44dbbb6cb68b0c943abf9c5fc3c17c00897cdf/config.json",
+      "api_response_sha256": "b66785f299629586a84d614523cbb3c0f1183ec63abb3431b5832404f65d6dd9",
+      "config_response_sha256": "9d7a9ab2be15452877bda2a335542c7c6ee500fc986c05a4b9ea5fba95fbf914",
+      "config": {
+        "architectures": [
+          "Qwen3DSparkModel"
+        ],
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "block_size": 7,
+        "bos_token_id": 151643,
+        "dtype": "bfloat16",
+        "enable_confidence_head": false,
+        "eos_token_id": 151645,
+        "head_dim": 128,
+        "hidden_act": "silu",
+        "hidden_size": 4096,
+        "initializer_range": 0.02,
+        "intermediate_size": 12288,
+        "layer_types": [
+          "full_attention",
+          "full_attention",
+          "full_attention",
+          "full_attention",
+          "full_attention"
+        ],
+        "markov_rank": 0,
+        "mask_token_id": 151669,
+        "max_position_embeddings": 40960,
+        "max_window_layers": 36,
+        "model_type": "qwen3",
+        "num_anchors": 512,
+        "num_attention_heads": 32,
+        "num_hidden_layers": 5,
+        "num_key_value_heads": 8,
+        "num_target_layers": 36,
+        "pad_token_id": null,
+        "rms_norm_eps": 1e-06,
+        "rope_parameters": {
+          "rope_theta": 1000000,
+          "rope_type": "default"
+        },
+        "sliding_window": null,
+        "target_layer_ids": [
+          1,
+          9,
+          17,
+          25,
+          33
+        ],
+        "tie_word_embeddings": false,
+        "transformers_version": "5.10.2",
+        "use_cache": true,
+        "use_sliding_window": false,
+        "vocab_size": 151936
+      },
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1128,
+          "git_blob_id": "31f44eeb9cabbd2062d6de78b5f490404592d56e",
+          "lfs_sha256": null
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 4586578776,
+          "git_blob_id": "302c86ed0059998dde9130b39db9eb26e8d51779",
+          "lfs_sha256": "9d9482b3d342c762dd428878ff1714da829beeadb9b823d4955a257ea7c067ae"
+        }
+      ]
+    },
+    "dspark": {
+      "repo": "deepseek-ai/dspark_qwen3_8b_block7",
+      "revision": "03326e5043815da1f81b109078b2889737c26017",
+      "status": "pinned_public_metadata_verified",
+      "api_url": "https://huggingface.co/api/models/deepseek-ai/dspark_qwen3_8b_block7/revision/03326e5043815da1f81b109078b2889737c26017?blobs=true",
+      "config_url": "https://huggingface.co/deepseek-ai/dspark_qwen3_8b_block7/resolve/03326e5043815da1f81b109078b2889737c26017/config.json",
+      "api_response_sha256": "aeb9fa8325c4ffcf0099959d197043d1a1d81f806672ade7a920f5fe423e2b54",
+      "config_response_sha256": "e470e70a553616f0dce8f783f42cfd25b7bd7dfdcd57ead680a0623040725611",
+      "config": {
+        "architectures": [
+          "Qwen3DSparkModel"
+        ],
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "block_size": 7,
+        "bos_token_id": 151643,
+        "confidence_head_with_markov": true,
+        "dtype": "bfloat16",
+        "enable_confidence_head": true,
+        "eos_token_id": 151645,
+        "head_dim": 128,
+        "hidden_act": "silu",
+        "hidden_size": 4096,
+        "initializer_range": 0.02,
+        "intermediate_size": 12288,
+        "layer_types": [
+          "full_attention",
+          "full_attention",
+          "full_attention",
+          "full_attention",
+          "full_attention"
+        ],
+        "markov_head_type": "vanilla",
+        "markov_rank": 256,
+        "mask_token_id": 151669,
+        "max_position_embeddings": 40960,
+        "max_window_layers": 36,
+        "model_type": "qwen3",
+        "num_anchors": 512,
+        "num_attention_heads": 32,
+        "num_hidden_layers": 5,
+        "num_key_value_heads": 8,
+        "num_target_layers": 36,
+        "pad_token_id": null,
+        "rms_norm_eps": 1e-06,
+        "rope_parameters": {
+          "rope_theta": 1000000,
+          "rope_type": "default"
+        },
+        "sliding_window": null,
+        "target_layer_ids": [
+          1,
+          9,
+          17,
+          25,
+          33
+        ],
+        "tie_word_embeddings": false,
+        "transformers_version": "5.10.2",
+        "use_cache": true,
+        "use_sliding_window": false,
+        "vocab_size": 151936
+      },
+      "files": [
+        {
+          "name": "config.json",
+          "size_bytes": 1201,
+          "git_blob_id": "66793be9520acdb300ddc46e695da6a9663f6895",
+          "lfs_sha256": null
+        },
+        {
+          "name": "model.safetensors",
+          "size_bytes": 4742170330,
+          "git_blob_id": "215cd3b7ee24c0b47aaf4ad580ec9e09cb7ac74b",
+          "lfs_sha256": "5c922d1f96c8d18dbdf005c40ea99878d9133d70eaa3be4bd1077ee5f2afc1e5"
+        }
+      ]
+    }
+  },
+  "scope": "Pinned draft metadata only; actual bytes/loading/native regression are runtime gates"
+}

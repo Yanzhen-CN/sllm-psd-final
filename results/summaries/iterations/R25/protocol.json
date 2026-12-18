@@ -1,0 +1,11 @@
+{
+  "id": "R25",
+  "parent": "R24",
+  "date": "2026-11-05",
+  "record_origin": "prospective_before_outcomes",
+  "title": "扩样固定比较恢复：统一原生回归停止条件",
+  "question": "固定DFlare恢复组合在更大独立请求上相对原始DFlash和原生DSpark表现如何，收益来自哪些阶段与调用数变化？",
+  "hypothesis": "R22观察到的收益可能依任务/来源变化，原生DSpark可提供强系统对照；额外恢复费用是否抵消省轮必须由正常完整计时和独立阶段台账验证，不预设正收益。",
+  "design": "contract SHA256=d8d6f6e92027ab7c127d8ac98b6c52c73c9fdc74bce18a0ad47405520d846afc。继承R24的208主请求、384未来请求、2工程请求、七臂、9批和13338调用。工程回归显式采用共同EOS 151645，另留存原生默认151645和151643；正常性能配置、模型、生成算法与预算沿用R24，复用R24 CPU资产。",
+  "gates": "源/全部输入/模型真实bytes与严格loading_info、全部594用途请求容量/ID/prompt/hash/历史隔离、CPU/launcher/CI/clean archive通过后才执行。先原生builder/generator与shared target的token/接受/query/EOS-bonus/cache回归，失败不进入主性能；主队列所有重复稳定，共享DFlare输出保持/seed接受保持、实际query/head/anchor推进和诊断扰动对账。正常和诊断分开，原生跨输出差异单列，不能声称AR无损/任务准确率/跨head训练匹配。每批独立raw审计后才推进下一预定批；所有失败/partial冻结，不选样本、不为显著追加、不修改活跃代码/协议。"
+}

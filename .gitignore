@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+cache/
+/data/
+third_party/*/
+results/runs/
+*.safetensors
+*.pt
+*.pth
+.env
+.env.*

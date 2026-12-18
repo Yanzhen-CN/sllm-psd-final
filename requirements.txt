@@ -1,0 +1,5 @@
+# CPU unit-test dependencies only, from the existing pinned CI environment.
+# Install CPU torch separately: pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+# The archived-result checker uses Python 3.11 standard library only.
+# This is NOT the full GPU inference environment.
+-r experiments/requirements-ci.txt
