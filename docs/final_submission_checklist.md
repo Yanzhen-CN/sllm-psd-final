@@ -6,7 +6,8 @@
 - [x] Portable input/asset preparation and B1/B8/System B launchers; no connection settings or personal cluster paths.
 - [x] GPU-hour estimate and uncertainty documented; public prompt sources attributed.
 - [ ] Fresh independent GPU rerun and original four-package historical manifest/launcher closure.
-- [ ] Confirm project license and course submission metadata separately.
-- [ ] Submit the approved IEEE paper and presentation under the required filenames; these are separate course deliverables.
+- [x] MIT license included.
+- [x] Final paper and presentation PDFs in `deliverables/`, with Team T02 filenames.
+- [ ] Confirm CourseWorks submission uses the identical paper and presentation files.
 
 No raw private archives, model weights or private Git history are intentionally included. Compact tables and CPU checks are not a new GPU reproduction.

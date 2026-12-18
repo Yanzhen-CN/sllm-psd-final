@@ -6,8 +6,9 @@ This repository contains the implementation, experiment scripts, frozen input id
 
 ## Team and deliverables
 
-- Peter Chen (GitHub: @Yanzhen-CN). Proposal role: systems profiling, adaptive allocation/scheduling and end-to-end evaluation.
-- [Course deliverables](deliverables/README.md)
+- **Team T02:** Peter Chen (GitHub: @Yanzhen-CN).
+- **Contribution:** Peter Chen conducted the independent course project, including the literature review, integration and profiling of speculative decoding methods, design and implementation of the shared-GPU scheduler, experimental evaluation, analysis, presentation, and final report preparation.
+- [Final paper (PDF)](deliverables/T02_SLLM_Final_Paper.pdf) · [Final presentation (PDF)](deliverables/T02_SLLM_Final_Presentation.pdf)
 - [Presentation source data](presentation/data/)
 - [Reproduction guide](docs/final_reproduction.md) · [GPU-hour accounting](docs/compute_accounting.md) · [Release scope and limitations](docs/final_submission_checklist.md)
 
@@ -147,4 +148,4 @@ Codex and ChatGPT were used for code generation and debugging, especially for ex
 
 ## 9. License and citation
 
-The paper uses Peter Chen as the author display name. Public URL: https://github.com/Yanzhen-CN/sllm-psd-final. Existing upstream licenses and revisions are recorded in repos.lock.yaml; the project's own release license and third-party rights must be respected; the small development prompt subset is attributed in [data attribution](docs/data_attribution.md). No permission to relicense third-party material is implied.
+The paper uses Peter Chen as the author display name. Public URL: https://github.com/Yanzhen-CN/sllm-psd-final. Existing upstream licenses and revisions are recorded in repos.lock.yaml; the project code is released under the [MIT License](LICENSE); third-party rights must be respected; the small development prompt subset is attributed in [data attribution](docs/data_attribution.md). No permission to relicense third-party material is implied.

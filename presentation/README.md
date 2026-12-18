@@ -11,4 +11,4 @@ These are the measured evidence panels, not the final submitted slide deck. See 
 | [04 — Continuous batches](figures/04-continuous.png) | Separate scheduled-switch experiment. |
 | [05 — Diagnosis](figures/05-diagnosis.png) | Extreme mix and repeat variability. |
 
-The original notebook and the separately submitted final presentation are not included in this code repository.
+The original notebook is not included. The [final presentation PDF](../deliverables/T02_SLLM_Final_Presentation.pdf) is available in the deliverables directory.

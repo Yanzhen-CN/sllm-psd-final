@@ -1,8 +1,8 @@
 # Final course deliverables
 
-Required by Friday, December 18, 2026, 11:59 PM ET:
+Team T02 · Scaling LLMs, Fall 2026
 
-- Final paper: T<ID>_SLLM_Final_Paper.pdf, IEEE conference two-column format, 8–10 pages excluding references.
-- Final presentation: T<ID>_SLLM_Final_Presentation.pptx or .pdf (10-minute talk).
+- [Final paper (PDF)](T02_SLLM_Final_Paper.pdf) — IEEE conference format, 10 pages excluding references.
+- [Final presentation (PDF)](T02_SLLM_Final_Presentation.pdf).
 
-The public code repository includes the supporting experiment figures and compact data in [presentation/](../presentation/), not the separately submitted final paper or slide deck. Submit the approved files to CourseWorks using the required Team ID filenames. No placeholder PDF or presentation is included.
+These are the approved files uploaded to this repository. Use the same files for the CourseWorks submission. The supporting experiment figures and compact data are in [presentation/](../presentation/).
